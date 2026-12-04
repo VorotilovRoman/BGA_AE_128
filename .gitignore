@@ -10,7 +10,8 @@ __pycache__/
 *.tmp
 
 # Automatic parameter search: bulky reproducible intermediates only.
-# Covers the current Russian-named experiment and new experiments under experiments/.
+# Covers all root-level Автоподбор* experiments, including «Автоподбор для 6 моделей»,
+# and new experiments under experiments/. Keep reports, manifests, presets and per-model CSVs.
 /Автоподбор*/**/images/
 /Автоподбор*/**/maps/
 /Автоподбор*/**/masks/
@@ -18,6 +19,7 @@ __pycache__/
 /Автоподбор*/**/records.jsonl
 /Автоподбор*/**/results.csv
 /Автоподбор*/**/records.sqlite3*
+/Автоподбор*/**/.work/
 /experiments/**/images/
 /experiments/**/maps/
 /experiments/**/masks/
@@ -25,6 +27,7 @@ __pycache__/
 /experiments/**/records.jsonl
 /experiments/**/results.csv
 /experiments/**/records.sqlite3*
+/experiments/**/.work/
 
 # Training continuation checkpoints (retain best.pt, best_meta.json, all metrics).
 /модели обученые по пресетам/**/weights/last.pt
