@@ -1,0 +1,32 @@
+# Local IDE / Python environment
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.tmp
+
+# Automatic parameter search: bulky reproducible intermediates only.
+# Covers the current Russian-named experiment and new experiments under experiments/.
+/Автоподбор*/**/images/
+/Автоподбор*/**/maps/
+/Автоподбор*/**/masks/
+/Автоподбор*/**/labels/
+/Автоподбор*/**/records.jsonl
+/Автоподбор*/**/results.csv
+/Автоподбор*/**/records.sqlite3*
+/experiments/**/images/
+/experiments/**/maps/
+/experiments/**/masks/
+/experiments/**/labels/
+/experiments/**/records.jsonl
+/experiments/**/results.csv
+/experiments/**/records.sqlite3*
+
+# Training continuation checkpoints (retain best.pt, best_meta.json, all metrics).
+/модели обученые по пресетам/**/weights/last.pt
+/модели обученые по пресетам/**/weights/interrupted.pt
+# No global image, mask, label, CSV, JSON, NPZ or PT ignore: retain datasets and reports.
