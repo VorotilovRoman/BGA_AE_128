@@ -3,14 +3,10 @@
     "batch_size": 4,
     "save_level": "maps",
     "max_seconds": 0,
-    "comparison": "common",
     "objective": "object_f1",
-    "max_combinations": 100,
-    "search_method": "random",
     "seed": 42,
     "min_recall": 0.0,
     "max_fpr": 1.0,
-    "development": false,
     "background": 0,
     "iou": 0.5,
     "images": [
@@ -594,25 +590,26 @@
     ],
     "models": [
         {
-            "path": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение архитектур\\BGA_ConvGN_DAE_128\\ae\\weights\\best.pt"
+            "path": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L64\\ae\\weights\\best.pt",
+            "split_manifest": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L64\\ae\\split.json"
         }
     ],
     "parameters": {
         "roi": "otsu_reconstruction",
-        "polarity": "dark",
+        "polarity": "auto",
         "roi_sigma": 1.0,
         "roi_components": "largest",
         "fill_holes": true,
         "roi_erode": 2,
         "roi_morphology": [],
-        "metric": "mae",
-        "sigma": 0.5,
+        "metric": "positive",
+        "sigma": 1.0,
         "threshold_mode": "absolute",
         "percentile": 99.0,
-        "absolute_threshold": 0.08,
+        "absolute_threshold": 0.05,
         "mad_coefficient": 4.0,
         "median_size": 0,
-        "min_area": 5,
+        "min_area": 1.0,
         "max_area": 0.0,
         "units": "model",
         "min_mean_error": 0.0,
@@ -670,7 +667,7 @@
     "input_mode": "images",
     "device": "cuda:0",
     "reference": {
-        "source": "C:\\Users\\prodis\\AppData\\Local\\Temp\\neuro-dataset-i4ugh8sh\\data.yaml",
+        "source": "C:\\Users\\prodis\\AppData\\Local\\Temp\\neuro-dataset-ivbt7vuh\\data.yaml",
         "kind": "yolo",
         "items": {
             "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00001.png": {
@@ -7035,6 +7032,7 @@
     "roi_classes": [],
     "yolo_classes": [],
     "duplicate_groups": [],
+    "comparison": "common",
     "tune": true,
     "yolo_path": "",
     "yolo_max_side": 1024,
@@ -7051,9 +7049,13 @@
         50,
         5
     ],
+    "geometric_roi": true,
     "optimize": true,
+    "search_method": "random",
+    "development": false,
     "fixed_control": true,
     "max_fp_per_image": null,
+    "strict_independence": false,
     "schema": "ae-experiment-v1",
     "application_version": 1,
     "python": "3.12.6",
@@ -7066,10 +7068,15 @@
         "opencv-python-headless": "4.13.0.92"
     },
     "fingerprints": {
-        "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение архитектур\\BGA_ConvGN_DAE_128\\ae\\weights\\best.pt": {
-            "sha256": "880b8efc1318932843cb1284be58cf0726356e14773459bb3ef5c8b975ef4b66",
-            "size": 3092477,
-            "mtime_ns": 1796380475767029100
+        "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L64\\ae\\split.json": {
+            "sha256": "8918243b0ad9387e50e39109e9fc2efd18c932a5f0fec602f1adcca91398a822",
+            "size": 33164,
+            "mtime_ns": 1796387701352626000
+        },
+        "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L64\\ae\\weights\\best.pt": {
+            "sha256": "9703db898805fc5ecee08fb1f0d5773116069bbcf033f2374589be8e01bf2aa9",
+            "size": 3096381,
+            "mtime_ns": 1796387869061852200
         },
         "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\test\\00007.png": {
             "sha256": "bee6d4a138bbc99ab43770e60f6d88a4f9e5f048bfb18a39a96c7de846103654",
@@ -12842,11 +12849,16 @@
             "mtime_ns": 1796334608160138400
         }
     },
+    "search_space_source": "default",
     "search_space": {
         "roi": [
             "full",
             "otsu_input",
-            "otsu_reconstruction"
+            "otsu_reconstruction",
+            "otsu_input_circle",
+            "otsu_reconstruction_circle",
+            "otsu_input_ellipse",
+            "otsu_reconstruction_ellipse"
         ],
         "polarity": [
             "auto",
@@ -12951,18 +12963,6 @@
         "connectivity": [
             4,
             8
-        ],
-        "image_rule": [
-            "candidates",
-            "mean",
-            "max",
-            "area"
-        ],
-        "image_threshold": [
-            0.01,
-            0.04,
-            0.08,
-            0.15
         ]
     }
 }
