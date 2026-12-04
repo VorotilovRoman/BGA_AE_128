@@ -1,0 +1,56 @@
+{
+    "schema": "ae-application-preset-v1",
+    "name": "BGA_ConvGN_DAE_128_L64/best.pt [L64]",
+    "description": "",
+    "parameters": {
+        "roi": "otsu_reconstruction_ellipse",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 2,
+        "roi_morphology": [],
+        "metric": "positive",
+        "sigma": 2.5,
+        "threshold_mode": "mad",
+        "percentile": 97.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 3.0,
+        "median_size": 5,
+        "min_area": 8.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.0,
+        "min_peak_error": 0.0,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [
+            {
+                "operation": "open",
+                "kernel_px": 5,
+                "shape": "Rectangle",
+                "iterations": 2
+            }
+        ],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+    },
+    "provenance": {
+        "model_sha256": "9703db898805fc5ecee08fb1f0d5773116069bbcf033f2374589be8e01bf2aa9",
+        "input_size": [
+            128,
+            128
+        ],
+        "preprocessing": "bga-percentile-pil-v1",
+        "experiment_id": "ff41c7abbb6f5186c1fa5a01",
+        "validation_group": "c216bdd21cfb0f91a01d3b8b"
+    }
+}
