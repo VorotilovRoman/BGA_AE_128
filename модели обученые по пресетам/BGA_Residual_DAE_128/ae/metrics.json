@@ -1,0 +1,21 @@
+{
+    "best_epoch": 188,
+    "best_val_loss": 0.021726987817708182,
+    "epochs_completed": 200,
+    "calibration": null,
+    "data": {
+        "source": "C:\\Users\\prodis\\Documents\\СТатья по пустотам и энкодеру\\DATASET_AE_VOID_67\\data.yaml",
+        "kind": "yaml",
+        "auto_split": false,
+        "counts": {
+            "train": 50,
+            "val": 17,
+            "calibration": 0,
+            "test": 10
+        },
+        "calibration_split": "val",
+        "annotation_policy": "ignored; normality not assumed; no anomaly calibration",
+        "calibration_enabled": false,
+        "validation_objective": "reconstruction_plus_beta_kl"
+    }
+}

@@ -1,0 +1,625 @@
+{
+  "generator": "DatasetGenerator_new",
+  "manifest_version": 2,
+  "formats": {
+    "yolo": false,
+    "masks": false,
+    "unet": false,
+    "coco": false,
+    "images_only": true
+  },
+  "class_names": {},
+  "yolo_obb_format": "corners",
+  "yolo_channels": 3,
+  "yolo_kinds": [],
+  "sources_input": 67,
+  "sources_total": 67,
+  "sources_excluded_unlabelled": 0,
+  "include_empty_annotations": true,
+  "include_unlabelled": true,
+  "sources_successful": 67,
+  "sources_skipped": 0,
+  "variants_expected": 67,
+  "variants_created": 67,
+  "variants_missing": 0,
+  "split_by_source": true,
+  "split_strategy": "random",
+  "source_split_plan": null,
+  "augmentation": {
+    "class_ids": null,
+    "splits": [
+      "train",
+      "val",
+      "test"
+    ],
+    "multiplier": 1,
+    "operations": {
+      "horizontal_flip": false,
+      "vertical_flip": false,
+      "rotate_90": true,
+      "random_rotate": false,
+      "random_rotate_angle": 5.0,
+      "random_crop": false,
+      "shear": false,
+      "shear_angle": 5.0
+    }
+  },
+  "audit_report": null,
+  "warnings": [],
+  "random_seed": 2026,
+  "output_policy": "error",
+  "mixed_output_policy": "normalize_segment",
+  "mask_class_offset": 1,
+  "splits": {
+    "train": [
+      {
+        "image": "00484.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00484.png"
+      },
+      {
+        "image": "00514.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00514.png"
+      },
+      {
+        "image": "00233.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00233.png"
+      },
+      {
+        "image": "00075.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00075.png"
+      },
+      {
+        "image": "00271.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00271.png"
+      },
+      {
+        "image": "00218.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00218.png"
+      },
+      {
+        "image": "00255.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00255.png"
+      },
+      {
+        "image": "00586.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00586.png"
+      },
+      {
+        "image": "00039.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00039.png"
+      },
+      {
+        "image": "00611.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00611.png"
+      },
+      {
+        "image": "00396.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00396.png"
+      },
+      {
+        "image": "00562.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00562.png"
+      },
+      {
+        "image": "00345.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00345.png"
+      },
+      {
+        "image": "00076.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00076.png"
+      },
+      {
+        "image": "00045.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00045.png"
+      },
+      {
+        "image": "00194.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00194.png"
+      },
+      {
+        "image": "00196.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00196.png"
+      },
+      {
+        "image": "00511.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00511.png"
+      },
+      {
+        "image": "00475.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00475.png"
+      },
+      {
+        "image": "00436.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00436.png"
+      },
+      {
+        "image": "00388.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00388.png"
+      },
+      {
+        "image": "00381.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00381.png"
+      },
+      {
+        "image": "00532.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00532.png"
+      },
+      {
+        "image": "00231.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00231.png"
+      },
+      {
+        "image": "00418.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00418.png"
+      },
+      {
+        "image": "00645.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00645.png"
+      },
+      {
+        "image": "00279.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00279.png"
+      },
+      {
+        "image": "00453.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00453.png"
+      },
+      {
+        "image": "00051.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00051.png"
+      },
+      {
+        "image": "00403.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00403.png"
+      },
+      {
+        "image": "00612.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00612.png"
+      },
+      {
+        "image": "00378.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00378.png"
+      },
+      {
+        "image": "00642.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00642.png"
+      },
+      {
+        "image": "00639.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00639.png"
+      },
+      {
+        "image": "00375.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00375.png"
+      },
+      {
+        "image": "00050.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00050.png"
+      },
+      {
+        "image": "00203.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00203.png"
+      },
+      {
+        "image": "00059.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00059.png"
+      },
+      {
+        "image": "00451.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00451.png"
+      },
+      {
+        "image": "00580.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00580.png"
+      },
+      {
+        "image": "00501.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00501.png"
+      },
+      {
+        "image": "00631.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00631.png"
+      },
+      {
+        "image": "00034.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00034.png"
+      },
+      {
+        "image": "00389.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00389.png"
+      },
+      {
+        "image": "00397.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00397.png"
+      },
+      {
+        "image": "00443.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00443.png"
+      },
+      {
+        "image": "00192.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00192.png"
+      },
+      {
+        "image": "00616.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00616.png"
+      },
+      {
+        "image": "00274.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00274.png"
+      },
+      {
+        "image": "00237.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00237.png"
+      }
+    ],
+    "val": [
+      {
+        "image": "00248.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00248.png"
+      },
+      {
+        "image": "00106.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00106.png"
+      },
+      {
+        "image": "00296.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00296.png"
+      },
+      {
+        "image": "00348.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00348.png"
+      },
+      {
+        "image": "00405.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00405.png"
+      },
+      {
+        "image": "00054.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00054.png"
+      },
+      {
+        "image": "00088.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00088.png"
+      },
+      {
+        "image": "00596.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00596.png"
+      },
+      {
+        "image": "00623.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00623.png"
+      },
+      {
+        "image": "00573.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00573.png"
+      },
+      {
+        "image": "00083.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00083.png"
+      },
+      {
+        "image": "00497.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00497.png"
+      },
+      {
+        "image": "00617.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00617.png"
+      },
+      {
+        "image": "00210.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00210.png"
+      },
+      {
+        "image": "00109.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00109.png"
+      },
+      {
+        "image": "00638.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00638.png"
+      },
+      {
+        "image": "00372.png",
+        "label": null,
+        "mask": null,
+        "annotations": null,
+        "annotation_status": "unlabelled",
+        "source": "d:\\датасеты на вкрм\\этап 4 анализ пустот шаров бга\\dataset_ball_big_without_void\\00372.png"
+      }
+    ],
+    "test": []
+  },
+  "runs": [
+    {
+      "sources_total": 67,
+      "variants_created": 67,
+      "random_seed": 2026,
+      "split_by_source": true,
+      "split_strategy": "random",
+      "augmentation": {
+        "class_ids": null,
+        "splits": [
+          "train",
+          "val",
+          "test"
+        ],
+        "multiplier": 1,
+        "operations": {
+          "horizontal_flip": false,
+          "vertical_flip": false,
+          "rotate_90": true,
+          "random_rotate": false,
+          "random_rotate_angle": 5.0,
+          "random_crop": false,
+          "shear": false,
+          "shear_angle": 5.0
+        }
+      },
+      "audit_report": null
+    }
+  ]
+}
