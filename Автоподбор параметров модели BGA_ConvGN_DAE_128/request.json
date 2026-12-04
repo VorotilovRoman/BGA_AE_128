@@ -595,18 +595,18 @@
         }
     ],
     "parameters": {
-        "roi": "otsu_reconstruction",
+        "roi": "full",
         "polarity": "auto",
         "roi_sigma": 1.0,
         "roi_components": "largest",
         "fill_holes": true,
-        "roi_erode": 2,
+        "roi_erode": 0,
         "roi_morphology": [],
-        "metric": "positive",
-        "sigma": 1.0,
-        "threshold_mode": "absolute",
+        "metric": "mae",
+        "sigma": 0.0,
+        "threshold_mode": "percentile",
         "percentile": 99.0,
-        "absolute_threshold": 0.05,
+        "absolute_threshold": 0.1,
         "mad_coefficient": 4.0,
         "median_size": 0,
         "min_area": 1.0,
@@ -667,7 +667,7 @@
     "input_mode": "images",
     "device": "cuda:0",
     "reference": {
-        "source": "C:\\Users\\prodis\\AppData\\Local\\Temp\\neuro-dataset-ivbt7vuh\\data.yaml",
+        "source": "C:\\Users\\prodis\\AppData\\Local\\Temp\\neuro-dataset-7k654_e6\\data.yaml",
         "kind": "yolo",
         "items": {
             "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00001.png": {
@@ -7056,6 +7056,7 @@
     "fixed_control": true,
     "max_fp_per_image": null,
     "strict_independence": false,
+    "journal_format": "sqlite-v1",
     "schema": "ae-experiment-v1",
     "application_version": 1,
     "python": "3.12.6",
