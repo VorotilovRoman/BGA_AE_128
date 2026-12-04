@@ -1,0 +1,38 @@
+{
+    "model": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение архитектур\\BGA_ConvGN_DAE_128\\ae\\weights\\best.pt",
+    "config": {
+        "arch": "conv_gn",
+        "model_type": "ae",
+        "in_channels": 1,
+        "preprocessing_version": "bga-percentile-pil-v1",
+        "img_h": 128,
+        "img_w": 128,
+        "latent_dim": 64,
+        "base": 32,
+        "norm_type": "gn",
+        "bottleneck_dilations": [
+            2,
+            4
+        ],
+        "keep_aspect": false,
+        "pad_value": 0,
+        "use_edge_channel": false,
+        "edge_kernel": "scharr",
+        "median_kernel": 3,
+        "edge_lo": 0.1,
+        "edge_hi": 0.35,
+        "logvar_min": -10.0,
+        "logvar_max": 10.0,
+        "vae_use_mean": true,
+        "model_in_channels": 1,
+        "out_channels": 1
+    },
+    "model_sha256": "880b8efc1318932843cb1284be58cf0726356e14773459bb3ef5c8b975ef4b66",
+    "input_size": [
+        128,
+        128
+    ],
+    "preprocessing": "bga-percentile-pil-v1",
+    "experiment_id": "a073b9e5fe0f8701f182a380",
+    "validation_group": "233857a6df61ebd8ef234a2f"
+}

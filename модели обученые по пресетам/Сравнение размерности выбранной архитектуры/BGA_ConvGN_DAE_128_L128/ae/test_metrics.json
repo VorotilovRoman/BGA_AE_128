@@ -1,0 +1,9 @@
+{
+    "metric": "mae",
+    "images": 10,
+    "mean_image_mae": 0.04062219671905041,
+    "assumption": "normality not assumed",
+    "used_for_selection": false,
+    "used_for_calibration": false,
+    "thresholds_applied": false
+}
