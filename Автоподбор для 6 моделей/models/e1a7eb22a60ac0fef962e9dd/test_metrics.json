@@ -1,0 +1,134 @@
+{
+    "test": {
+        "expected": 58,
+        "attempted": 58,
+        "checked": 58,
+        "known": 58,
+        "rejected": 0,
+        "errors": 0,
+        "no_objects": 0,
+        "crops": 58,
+        "complete": true,
+        "eligible": true,
+        "object_counts": {
+            "tp": 72,
+            "fp": 21,
+            "fn": 141
+        },
+        "object_metrics": {
+            "precision": 0.7741935483870968,
+            "recall": 0.3380281690140845,
+            "f1": 0.47058823529411764
+        },
+        "image_metrics": {
+            "precision": 1.0,
+            "recall": 0.8793103448275862,
+            "f1": 0.9357798165137615,
+            "tp": 51,
+            "fp": 0,
+            "fn": 7,
+            "tn": 0,
+            "specificity": null,
+            "balanced_accuracy": null,
+            "roc_auc": null,
+            "pr_auc": null
+        },
+        "pixel_metrics": {
+            "IoU": 0.4848404107058665,
+            "Dice": 0.6530539002173062,
+            "Precision": 0.7700210084033613,
+            "Recall": 0.5669356932544484,
+            "F1": 0.6530539002173062,
+            "Accuracy": 0.9770494763604526
+        },
+        "pixel_images": 58,
+        "fp_per_image": 0.3620689655172414,
+        "void_error_pp": null,
+        "void_error_images": 0,
+        "roi_missed_pixels": 143,
+        "object_iou": {
+            "0.25": {
+                "precision": 0.8924731182795699,
+                "recall": 0.38967136150234744,
+                "f1": 0.5424836601307189
+            },
+            "0.5": {
+                "precision": 0.7741935483870968,
+                "recall": 0.3380281690140845,
+                "f1": 0.47058823529411764
+            },
+            "0.75": {
+                "precision": 0.3870967741935484,
+                "recall": 0.16901408450704225,
+                "f1": 0.23529411764705882
+            }
+        },
+        "seconds": 1.5780000004451722
+    },
+    "test_fixed": {
+        "expected": 58,
+        "attempted": 58,
+        "checked": 58,
+        "known": 58,
+        "rejected": 0,
+        "errors": 0,
+        "no_objects": 0,
+        "crops": 58,
+        "complete": true,
+        "eligible": true,
+        "object_counts": {
+            "tp": 74,
+            "fp": 104,
+            "fn": 139
+        },
+        "object_metrics": {
+            "precision": 0.4157303370786517,
+            "recall": 0.3474178403755869,
+            "f1": 0.37851662404092073
+        },
+        "image_metrics": {
+            "precision": 1.0,
+            "recall": 0.9827586206896551,
+            "f1": 0.991304347826087,
+            "tp": 57,
+            "fp": 0,
+            "fn": 1,
+            "tn": 0,
+            "specificity": null,
+            "balanced_accuracy": null,
+            "roc_auc": null,
+            "pr_auc": null
+        },
+        "pixel_metrics": {
+            "IoU": 0.43992402386329515,
+            "Dice": 0.6110378277917545,
+            "Precision": 0.6271679897641688,
+            "Recall": 0.5957165664031643,
+            "F1": 0.6110378277917545,
+            "Accuracy": 0.9711048626077586
+        },
+        "pixel_images": 58,
+        "fp_per_image": 1.793103448275862,
+        "void_error_pp": null,
+        "void_error_images": 0,
+        "roi_missed_pixels": 143,
+        "object_iou": {
+            "0.25": {
+                "precision": 0.5561797752808989,
+                "recall": 0.4647887323943662,
+                "f1": 0.5063938618925832
+            },
+            "0.5": {
+                "precision": 0.4157303370786517,
+                "recall": 0.3474178403755869,
+                "f1": 0.37851662404092073
+            },
+            "0.75": {
+                "precision": 0.20224719101123595,
+                "recall": 0.16901408450704225,
+                "f1": 0.18414322250639387
+            }
+        },
+        "seconds": 1.7519999991636723
+    }
+}
