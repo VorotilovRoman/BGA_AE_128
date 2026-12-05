@@ -1,0 +1,9 @@
+﻿split,from_percent,to_percent,status,TP,FN
+test,0,0.1,N/A,,
+test,0.1,0.5,N/A,,
+test,0.5,1.0,N/A,,
+test,1.0,100.0,N/A,,
+test_fixed,0,0.1,N/A,,
+test_fixed,0.1,0.5,N/A,,
+test_fixed,0.5,1.0,N/A,,
+test_fixed,1.0,100.0,N/A,,

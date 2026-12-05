@@ -1,0 +1,139 @@
+{
+    "schema": "ae-optimized-pipeline-v1",
+    "model": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L32\\ae\\weights\\best.pt",
+    "model_config": {
+        "arch": "conv_gn",
+        "model_type": "ae",
+        "in_channels": 1,
+        "preprocessing_version": "bga-percentile-pil-v1",
+        "img_h": 128,
+        "img_w": 128,
+        "latent_dim": 32,
+        "base": 32,
+        "norm_type": "gn",
+        "bottleneck_dilations": [
+            2,
+            4
+        ],
+        "keep_aspect": false,
+        "pad_value": 0,
+        "use_edge_channel": false,
+        "edge_kernel": "scharr",
+        "median_kernel": 3,
+        "edge_lo": 0.1,
+        "edge_hi": 0.35,
+        "logvar_min": -10.0,
+        "logvar_max": 10.0,
+        "vae_use_mean": true,
+        "model_in_channels": 1,
+        "out_channels": 1
+    },
+    "provenance": {
+        "model_sha256": "55fc50b212125df0ec7c58f6bc33e7b2eeebb413cb6c366de8f0b9b5af1f22c5",
+        "input_size": [
+            128,
+            128
+        ],
+        "preprocessing": "bga-percentile-pil-v1",
+        "experiment_id": "b32e0a3eaa227de23a233d21",
+        "validation_group": "5e50b9cb38a9dbf3cf38bb67"
+    },
+    "parameters": {
+        "roi": "otsu_input_ellipse",
+        "polarity": "auto",
+        "roi_sigma": 1.0,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+            {
+                "operation": "erode",
+                "kernel_px": 7,
+                "shape": "Cross",
+                "iterations": 2
+            }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "absolute",
+        "percentile": 99.0,
+        "absolute_threshold": 0.04,
+        "mad_coefficient": 4.0,
+        "median_size": 0,
+        "min_area": 10.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.05,
+        "min_peak_error": 0.05,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 8,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+    },
+    "application": {
+        "input_mode": "images",
+        "geometry": {
+            "morphology_steps": [
+                {
+                    "operation": "erode",
+                    "kernel_px": 0,
+                    "iterations": 1
+                },
+                {
+                    "operation": "dilate",
+                    "kernel_px": 0,
+                    "iterations": 1
+                },
+                {
+                    "operation": "close",
+                    "kernel_px": 0,
+                    "iterations": 1
+                },
+                {
+                    "operation": "open",
+                    "kernel_px": 0,
+                    "iterations": 1
+                }
+            ],
+            "contour_width_px": null,
+            "shape_name": "Rectangle",
+            "contour_only": true,
+            "auto_crop": false,
+            "auto_rotate": false,
+            "padding": 0,
+            "off_x": 0,
+            "off_y": 0,
+            "fine_angle": 0.0,
+            "fill_mode": "none",
+            "manual_ops": [],
+            "invert": false
+        },
+        "yolo_path": "",
+        "yolo_parameters": {
+            "conf": 0.75,
+            "iou": 0.45,
+            "imgsz": 640,
+            "device": "0",
+            "verbose": false
+        },
+        "yolo_max_side": 1024,
+        "yolo_classes": [],
+        "roi_reference": null,
+        "roi_classes": [],
+        "background": 0,
+        "ignore": null,
+        "device": "cuda:0",
+        "batch_size": 4
+    },
+    "request_file": "../../request.json",
+    "request_sha256": "b6a9fb0e091cda82c678030daa5556b2b6029dd6170bc087b249e28fbaa85d62"
+}
