@@ -1,0 +1,56 @@
+{
+    "schema": "ae-application-preset-v1",
+    "name": "BGA_ConvGN_DAE_128_L128/best.pt [L128]",
+    "description": "",
+    "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+            {
+                "iterations": 2,
+                "kernel_px": 7,
+                "operation": "erode",
+                "shape": "Cross"
+            }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.0,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+    },
+    "provenance": {
+        "model_sha256": "eaed03f56637a5c098a24e19f6960194dee44ae211bd7b80b87fd748870f45d2",
+        "input_size": [
+            128,
+            128
+        ],
+        "preprocessing": "bga-percentile-pil-v1",
+        "experiment_id": "2c9f70476249cb39b482d492",
+        "validation_group": "5ba794d50f7365c529b6cc66"
+    }
+}
