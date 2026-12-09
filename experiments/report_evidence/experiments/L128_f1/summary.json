@@ -1,0 +1,174 @@
+{
+    "artifact_bytes": 42586008,
+    "status": "completed",
+    "failure": null,
+    "input_mode": "images",
+    "roi_source": null,
+    "groups": [
+        {
+            "id": "186dbcb0c4239ffea4695159",
+            "model": "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L128\\ae\\weights\\best.pt",
+            "parameters": {
+                "roi": "otsu_input_circle",
+                "polarity": "auto",
+                "roi_sigma": 0.5,
+                "roi_components": "largest",
+                "fill_holes": true,
+                "roi_erode": 3,
+                "roi_morphology": [
+                    {
+                        "operation": "erode",
+                        "kernel_px": 7,
+                        "shape": "Cross",
+                        "iterations": 1
+                    }
+                ],
+                "metric": "positive",
+                "sigma": 0.5,
+                "threshold_mode": "percentile",
+                "percentile": 90.0,
+                "absolute_threshold": 0.35,
+                "mad_coefficient": 6.0,
+                "median_size": 3,
+                "min_area": 25.0,
+                "max_area": 0.0,
+                "units": "model",
+                "min_mean_error": 0.02,
+                "min_peak_error": 0.04,
+                "min_circularity": 0.0,
+                "max_eccentricity": 0.0,
+                "min_solidity": 0.0,
+                "max_aspect_ratio": 0.0,
+                "min_border_distance": 0.0,
+                "min_contrast": 0.0,
+                "connectivity": 4,
+                "morphology": [],
+                "merge": false,
+                "image_rule": "candidates",
+                "image_threshold": 0.1,
+                "output_mode": "segment",
+                "class_id": 0
+            },
+            "split": "val",
+            "expected": 115,
+            "model_config": {
+                "arch": "conv_gn",
+                "model_type": "ae",
+                "in_channels": 1,
+                "preprocessing_version": "bga-percentile-pil-v1",
+                "img_h": 128,
+                "img_w": 128,
+                "latent_dim": 128,
+                "base": 32,
+                "norm_type": "gn",
+                "bottleneck_dilations": [
+                    2,
+                    4
+                ],
+                "keep_aspect": false,
+                "pad_value": 0,
+                "use_edge_channel": false,
+                "edge_kernel": "scharr",
+                "median_kernel": 3,
+                "edge_lo": 0.1,
+                "edge_hi": 0.35,
+                "logvar_min": -10.0,
+                "logvar_max": 10.0,
+                "vae_use_mean": true,
+                "model_in_channels": 1,
+                "out_channels": 1
+            },
+            "calibration": null,
+            "summary": {
+                "expected": 115,
+                "attempted": 115,
+                "checked": 115,
+                "known": 115,
+                "rejected": 0,
+                "errors": 0,
+                "no_objects": 0,
+                "crops": 115,
+                "complete": true,
+                "eligible": true,
+                "object_counts": {
+                    "tp": 287,
+                    "fp": 109,
+                    "fn": 143
+                },
+                "object_metrics": {
+                    "precision": 0.7247474747474747,
+                    "recall": 0.6674418604651163,
+                    "f1": 0.6949152542372882
+                },
+                "image_metrics": {
+                    "precision": 1.0,
+                    "recall": 1.0,
+                    "f1": 1.0,
+                    "tp": 115,
+                    "fp": 0,
+                    "fn": 0,
+                    "tn": 0,
+                    "specificity": null,
+                    "balanced_accuracy": null,
+                    "roc_auc": null,
+                    "pr_auc": null
+                },
+                "pixel_metrics": {
+                    "IoU": 0.6571859103841218,
+                    "Dice": 0.7931348031215056,
+                    "Precision": 0.7819654731962972,
+                    "Recall": 0.8046278345391704,
+                    "F1": 0.7931348031215056,
+                    "Accuracy": 0.9835594429347826
+                },
+                "pixel_images": 115,
+                "fp_per_image": 0.9478260869565217,
+                "void_error_pp": null,
+                "void_error_images": 0,
+                "roi_missed_pixels": 1025,
+                "object_iou": {
+                    "0.25": {
+                        "precision": 0.8080808080808081,
+                        "recall": 0.7441860465116279,
+                        "f1": 0.774818401937046
+                    },
+                    "0.5": {
+                        "precision": 0.7247474747474747,
+                        "recall": 0.6674418604651163,
+                        "f1": 0.6949152542372882
+                    },
+                    "0.75": {
+                        "precision": 0.45707070707070707,
+                        "recall": 0.42093023255813955,
+                        "f1": 0.43825665859564167
+                    }
+                },
+                "seconds": 3.053000000771135
+            },
+            "quality": 0.6949152542372882
+        }
+    ],
+    "records": 115,
+    "comparison": "common",
+    "winners": {},
+    "model_issues": {},
+    "independence": {},
+    "selected_model": null,
+    "rankings": {
+        "train": [],
+        "val": [
+            "186dbcb0c4239ffea4695159"
+        ],
+        "test": [],
+        "test_fixed": [],
+        "all": []
+    },
+    "validation": "fixed_train_val_research",
+    "warnings": [
+        "Семантическая маска: соприкасающиеся дефекты могут образовать один объект.",
+        "Пустой знаменатель и ROC/PR без двух классов — N/A.",
+        "Карта ошибки не является вероятностью дефекта.",
+        "Merge объединяет экспортируемые BBox/OBB, но не компоненты бинарной маски для объектных метрик.",
+        "Контроль точных копий дополняйте группами плат и снимков."
+    ]
+}

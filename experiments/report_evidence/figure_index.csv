@@ -1,0 +1,13 @@
+﻿profile,category,image,figure,tp,fp,fn
+L32_f1,clean_match,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00303.png,L32_f1_clean_match.png,3,0,0
+L32_f1,false_positive,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00449.png,L32_f1_false_positive.png,4,1,1
+L32_f1,false_negative,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00054.png,L32_f1_false_negative.png,2,2,2
+L128_f1,clean_match,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00171.png,L128_f1_clean_match.png,3,0,0
+L128_f1,false_positive,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00590.png,L128_f1_false_positive.png,2,1,0
+L128_f1,false_negative,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00037.png,L128_f1_false_negative.png,4,1,2
+L32_f2,clean_match,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00129.png,L32_f2_clean_match.png,3,0,0
+L32_f2,false_positive,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00144.png,L32_f2_false_positive.png,1,2,1
+L32_f2,false_negative,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00598.png,L32_f2_false_negative.png,2,1,1
+L128_f2,clean_match,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00058.png,L128_f2_clean_match.png,3,0,0
+L128_f2,false_positive,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00045.png,L128_f2_false_positive.png,2,2,0
+L128_f2,false_negative,D:\ДАТАСЕТЫ НА ВКРМ\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\DATASET_BALL_BIG_SEGMENT_577_SPLIT\images\val\00547.png,L128_f2_false_negative.png,2,0,1
