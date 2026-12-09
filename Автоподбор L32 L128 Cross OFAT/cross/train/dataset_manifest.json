@@ -1,0 +1,3241 @@
+{
+    "counts": {
+        "train": 404,
+        "val": 0,
+        "test": 0
+    },
+    "images": {
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00001.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9863f40452c98294da4422ff814d3b793ecad3d2fdbfe60ccea5baafc91b3896",
+            "size": 199139,
+            "mtime_ns": 1796334593846777900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00002.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7fc9a069729ea76c952cf48141dea227e4a6857be2a7c55a5abdd4a932acb7a1",
+            "size": 221509,
+            "mtime_ns": 1796334593884550100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00004.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "835c8f5c9b1b7881f211698ff81005db2f6cfb1f1075517d0f3c4443e07babe7",
+            "size": 205331,
+            "mtime_ns": 1796334593953882000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00005.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5167a0d7ddd3eafa5b0b625b46a6713ef1da3f940692d3f31311bc5f258c29e4",
+            "size": 202248,
+            "mtime_ns": 1796334593975367200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00009.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "67458c025bc5c5b5bcc3ebd912f05cb6b8bfca73562a951561f8e2b153b0e4e3",
+            "size": 204326,
+            "mtime_ns": 1796334594069633200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00012.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f51dbdcb9a3acb5715dfa5f82ed9d0fba54a646932d2f14d7c2abc636fe0378e",
+            "size": 185443,
+            "mtime_ns": 1796334594134083400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00015.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "99fe32b02210b833d0208a3951706d1e049a003f3a189688c4e50f3f337a1cf9",
+            "size": 186716,
+            "mtime_ns": 1796334594201607100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00016.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ab28d9366586330050fcf36ae8b8e639258262383ef9757573e525f9900b5fa7",
+            "size": 193440,
+            "mtime_ns": 1796334594222187900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00019.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8388bd9b9369a108018145ccaa032cc1a2ef34638ebc2f583b658e398a5d58f6",
+            "size": 215766,
+            "mtime_ns": 1796334594293198700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00020.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "866ff777069c1f38697e120c640765c0d460991396c4dee748cae5bf5feb3761",
+            "size": 189481,
+            "mtime_ns": 1796334594316152500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00022.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d58fa168dd6d3877c14d72f730f0e171cd4e4bbcedcfc01e0b48b1865ec919b5",
+            "size": 210616,
+            "mtime_ns": 1796334594358973100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00023.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "73b0179dab654d1bdf218c1735cd978bed0a65cbb31c5ef4a718d846aba2989a",
+            "size": 184811,
+            "mtime_ns": 1796334594382183000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00027.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "615ab46a2bb350e1fe3c878229235cec8f0a7659e9060c5c75ae4c7fcd8800cc",
+            "size": 263963,
+            "mtime_ns": 1796334594480435900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00029.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "680b6b47225a412ca24b1d77fcbdc0c8498140696bdc1916b48f5f7fb6ac7f4e",
+            "size": 268760,
+            "mtime_ns": 1796334594536776400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00030.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e14b7781cdecc9cbf3bd5fe9782dd8457a4d71f68f8d5475b50ef4a74a556650",
+            "size": 257324,
+            "mtime_ns": 1796334594566660900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00033.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8391481853a07e7f012c255e0592b5dd5500093e888e11e94d809a7aef3ab41a",
+            "size": 257854,
+            "mtime_ns": 1796334594646288200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00034.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3bf70d6c370516afa046ccd867d31f229eb97b032d0ce42684b4fd55b79be9e4",
+            "size": 264264,
+            "mtime_ns": 1796334594670881200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00035.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9f068148d00d3ae4e42836a68e7dffd6aa87d4a6845302043f98d23945531b83",
+            "size": 286044,
+            "mtime_ns": 1796334594698190700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00036.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2f2426c940ad1a844bbe128cde97faf7e4015be4a2eeabb3aa7c63a2e2241b10",
+            "size": 269577,
+            "mtime_ns": 1796334594724864900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00038.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6ef77f21334faaa9b5133e0a93bf985d4a5207e6215dbfa281cd34082c22e458",
+            "size": 270131,
+            "mtime_ns": 1796334594772568200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00040.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "90a90958f030ea796580fe613e92ac33434b4d2604740d22eb07d945d3a9aad6",
+            "size": 220934,
+            "mtime_ns": 1796334594816500600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00041.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "acf0259aeb3fdb3e807a98f0ace3fa9d003c078d05dd5f5469d10956aa795f0b",
+            "size": 231267,
+            "mtime_ns": 1796334594840199400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00043.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a9135881e881436bce66e3f01a72c0647883110d91c669eb7f0001315253ad2a",
+            "size": 246347,
+            "mtime_ns": 1796334594886098700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00046.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "91dfe0cbd7f6329def3d028575a1589a5db249ce2bb78debf4a3dfdee0d6d7dc",
+            "size": 233948,
+            "mtime_ns": 1796334594954452900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00048.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ba03b7dd5adfd2e760aafcea6293756c822c2d8b68a227d086da32c55e0a8c82",
+            "size": 219012,
+            "mtime_ns": 1796334594977890200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00049.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3b7d09486e6a86ff102674c295c9b85b8167fa738e4f419d50258cb3c7a7e064",
+            "size": 223236,
+            "mtime_ns": 1796334594997548400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00050.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b28275306f607f75571eb09fb77196ebf86588afb1c494e7faf5b7d1469bc079",
+            "size": 233094,
+            "mtime_ns": 1796334595021961200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00051.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a7f5220a25044101b1cbae04b3af2e03978942972d8f1f5597a3552c3706bc1d",
+            "size": 231228,
+            "mtime_ns": 1796334595046932300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00052.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ee1ee6d58966e3bdd613643da3121ad031e99af7bc99f78372818c4500936c31",
+            "size": 232529,
+            "mtime_ns": 1796334595068516000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00053.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "addf9ee89ba2fc1cb5e4350c887783c0c3bc7dc95be3df34221c2fbe2048236c",
+            "size": 217469,
+            "mtime_ns": 1796334595094256500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00056.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c236113958d915c34c09580d2420597251bcedcc01ee035a3389085b8f54db44",
+            "size": 219899,
+            "mtime_ns": 1796334595134425500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00057.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6f996fa4d9f973388019edc431278a0ef71cbe59bd9af275b1d71cbd13d6d3f1",
+            "size": 225910,
+            "mtime_ns": 1796334595162506300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00060.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "40b8790f9ca85eafb84a17ad7d5334a04006b24664697b2d615bd4051313b852",
+            "size": 277477,
+            "mtime_ns": 1796334595231504000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00062.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "73817e7880c941754bd3e3c5359cb04bcf42f87f6fd710d2634d4c9eb38729b8",
+            "size": 258720,
+            "mtime_ns": 1796334595277285500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00064.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3298bfd5b981b612ea8124a7722b305da4e3fb7c5435c18dd9d7398b7eeff1f1",
+            "size": 256974,
+            "mtime_ns": 1796334595328087700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00067.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "edfb0f7c968bfa9ef3baef411533b6eaea85596291ecbddfbcc6d7225860b6f0",
+            "size": 265259,
+            "mtime_ns": 1796334595401519300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00069.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e06dc2d6afcf55c21906ab9551234c98ef90dc85bbb2ee327f727725aa328c80",
+            "size": 266767,
+            "mtime_ns": 1796334595446829900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00071.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "71e7021703c9adce4d7b56899e60158a929cc20bef0f9d6e7981c3c0f386a09a",
+            "size": 252474,
+            "mtime_ns": 1796334595500082700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00072.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c951e6e20353cf4031170955607bc8947e49652c8e51f1bb7b5fc3c20a3f0eb4",
+            "size": 267970,
+            "mtime_ns": 1796334595522560000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00073.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a32572b74d1d329f409b650ef05e4f615afc3808a5733fb33d140f9ce24fa5f6",
+            "size": 268989,
+            "mtime_ns": 1796334595546915900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00074.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "33ad87c86a06259f81f301e3dc34b2c11cc84b0e80c78ef1f5d66db2e986049a",
+            "size": 273065,
+            "mtime_ns": 1796334595574430800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00077.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5bf1a0c6ef062fcce804d0ff6a128832b315d1606512a1f1a549c1b5c8f69822",
+            "size": 225087,
+            "mtime_ns": 1796334595642238000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00078.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "686451ba39820964e87138ee7853fef3ae7914dc4186fc9a57416f1ec20b9e8a",
+            "size": 221743,
+            "mtime_ns": 1796334595664781600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00082.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "239f98995cc895707ca896121530becb6ba8dc116c1a62052f2f0319f282ea60",
+            "size": 223521,
+            "mtime_ns": 1796334595707891600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00083.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "52b278c5ee6b905a2f3f09fc414ff9aa9775b63d63b109acccd65e281a47d4b7",
+            "size": 217447,
+            "mtime_ns": 1796334595734911300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00088.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9e4a7b49686a1f362efb70168d0bc883c8f4cfd3be51ce8b162dd7db2bb3538c",
+            "size": 221333,
+            "mtime_ns": 1796334595776570900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00090.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "87b6f341eb5fee92a4ee376243d69f259f67ff17235b2dd78071d1cb2f9df313",
+            "size": 356013,
+            "mtime_ns": 1796334595834644500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00091.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ec89dd6e0b75e3bde2285b548ff03991ec3d4dd3789f1adc2c60525741f93dc1",
+            "size": 377337,
+            "mtime_ns": 1796334595868506400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00092.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b8f653bb7cb5405230c8af3ab3f69087943340aab652ad7798d302d96a659ce4",
+            "size": 249341,
+            "mtime_ns": 1796334595891637500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00094.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "056a742251737a0073d5156b648eb119aef9cbe5dc1c31b693fdb2b419a7f3fc",
+            "size": 253343,
+            "mtime_ns": 1796334595945256600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00095.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b294dbccabb990470aa2dcd932427475d5f76a30c5a660f6e7a08ad552aa70be",
+            "size": 207940,
+            "mtime_ns": 1796334595967259800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00096.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9fa3ec2f09291199bf43f9af90ae65c740651d7923ab6945976e2e02342ca6c6",
+            "size": 240824,
+            "mtime_ns": 1796334595999454900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00097.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "60dd170802ace897b964900d941e4cad4c10e1e369c04cd12816f7fd8aac46fd",
+            "size": 221766,
+            "mtime_ns": 1796334596022024300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00098.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "602edf84deb01e0ac4bc48aa0ec7179b27eb7e04414f31ba4349e7dd426ee061",
+            "size": 239683,
+            "mtime_ns": 1796334596046051600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00099.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "64af0c60257dd7c8eb6f99980f8c4920fe6da7cd66292dc310243dd4016a7348",
+            "size": 223314,
+            "mtime_ns": 1796334596070255300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00101.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "263b784f46359a09c4de06bdc6b4ba905632e65066959ff750f393e2cdc38967",
+            "size": 220368,
+            "mtime_ns": 1796334596115932200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00102.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "53a864ba9ad14c8d96c899abff5387e040f1bdaebdb64a728289944d61b5094d",
+            "size": 226819,
+            "mtime_ns": 1796334596141802900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00104.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3f8a00cdaee16371f8987ddbcc5e7fe0aeb7f3a207776f13a7930b89c2b4662a",
+            "size": 224459,
+            "mtime_ns": 1796334596186104100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00105.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4f4ea392fa2a315b767261c02b66b56622415241ed9e6da919b5df063890071d",
+            "size": 231323,
+            "mtime_ns": 1796334596211295400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00107.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "23074189e3406f92c470066d5a1379b1348b6d8a5aae4e86e18437965aa512a7",
+            "size": 217621,
+            "mtime_ns": 1796334596253524800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00108.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8c53f5d322346a64f1adfc718b109a89c3f1a319c2015d7e8950198cbe9fda31",
+            "size": 216028,
+            "mtime_ns": 1796334596274759500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00109.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "be77e17c2402cf20eacae7e17feea1e57c8949f6a16cd43eb9d59eea88d92e9f",
+            "size": 207722,
+            "mtime_ns": 1796334596294187200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00110.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e45e853ee56e2b83c22ee2ea1ab9c2f79bc88aa051a42fa2ba6e0ff842d1e287",
+            "size": 216952,
+            "mtime_ns": 1796334596315848300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00111.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4c351c48ce974781d3c2c273dff6201d836fcf22647d42e101bf0188ab2f672f",
+            "size": 221334,
+            "mtime_ns": 1796334596335347300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00112.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6130f12ee32569ce8ad8a1798ba25dc95912650391de95dbbc76e1ad515e5445",
+            "size": 210319,
+            "mtime_ns": 1796334596358156000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00113.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4e31acfa08081b16b0a934bb3817b043d83c511059b87ea7d90941015577c3ef",
+            "size": 234109,
+            "mtime_ns": 1796334596384137600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00114.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5e620bd960095109edcccaac65b6070b273f1d1a66d7fca833ca2f1d470ba75b",
+            "size": 208801,
+            "mtime_ns": 1796334596408811300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00115.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "619c3b41e652fae4447b87f983dcae559dca8abebf5836dfa6b31c21979d7cae",
+            "size": 246231,
+            "mtime_ns": 1796334596431158300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00120.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "747f5b75b8846bcf04946a00a095c4b3128c35d4b1a4807102f45d06852bde04",
+            "size": 217067,
+            "mtime_ns": 1796334596454232300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00122.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "015c805cefc44f9387345d18d83a423eb807de87ce50c3d8b043293361ff4f65",
+            "size": 216989,
+            "mtime_ns": 1796334596500658500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00123.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "217930692fc25e63508a149b3ab49ea3c75a5c84102288f6c1ca0c110e3ba3fc",
+            "size": 214042,
+            "mtime_ns": 1796334596520800900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00125.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "41a27951bcdc32f8096be690ee94253237992935c8024b39d8b50b5617386a3e",
+            "size": 212057,
+            "mtime_ns": 1796334596540443100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00126.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9a65de544e916902ba6d4ea4db403654af4764fc8291c8c4d4dd6cdb25114789",
+            "size": 211985,
+            "mtime_ns": 1796334596563318100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00128.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "dd648b844cf2801dcaba809a1e996829a3ae223c9be5e94d5c24cc25025abfbe",
+            "size": 286257,
+            "mtime_ns": 1796334596589573600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00130.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a06f522e92832686cb08db6c4098f25546d5b24e39f37fcd48ed1b9c5d2fa711",
+            "size": 277018,
+            "mtime_ns": 1796334596640849500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00132.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "99cbf09f4c7c688d7bf1b2f312dc472ed0860231b3769cce31383b1aeb67cf7e",
+            "size": 265588,
+            "mtime_ns": 1796334596689050100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00133.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "bc8f2c3cee9567c02282ff0a6107d4945d68ff3eff36e00a89a4741c6899c853",
+            "size": 278028,
+            "mtime_ns": 1796334596713185800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00134.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f681d6d2754720c158e8b08ba8c41c337c177893f5910596608dcb4909f20992",
+            "size": 282855,
+            "mtime_ns": 1796334596736549200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00135.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "256d2e0cf3ecf2e8679d17bb32886a461af64ea589d56bbfb4d8eeffb04ae08f",
+            "size": 261082,
+            "mtime_ns": 1796334596762204700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00136.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "06620a6fdf6bbdc78135a702d6664dcca3c37dac1623ccdedb809980a088e633",
+            "size": 269653,
+            "mtime_ns": 1796334596794039800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00137.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "04fb2e83af53fbe31b65426997564e33eeeae1f7c87667cab54d91d77d6e650c",
+            "size": 262199,
+            "mtime_ns": 1796334596818546600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00138.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "03b428ab9ca9b11c72a0ec6ed60a20745cb4c74fa2b20e615b07bcd1171d322f",
+            "size": 250243,
+            "mtime_ns": 1796334596840066500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00139.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b9f49dbc54e9e2b1302428c515d6c41f2884ed09b095f83775cd606005332e1b",
+            "size": 288944,
+            "mtime_ns": 1796334596864026600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00140.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b41e5f3de1b04a3c96c39901ac869ca53917c059730b412ac56227360ef8cbbb",
+            "size": 476705,
+            "mtime_ns": 1796334596895721300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00141.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9a3a20425e18acb5470aaeb5abda240d20efdae862df02bb015a75624806b73e",
+            "size": 441322,
+            "mtime_ns": 1796334596929375500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00145.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "95780b7ac611e40f80013988295e88f8341547872470744e42860826c023f14c",
+            "size": 491413,
+            "mtime_ns": 1796334597062903600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00146.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6cbb7c8f55cbc58830f49434a94f630ef3226359696818c5c8a8ac41a55acae0",
+            "size": 516196,
+            "mtime_ns": 1796334597096067600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00149.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "da1e141d699ee4221761bf341258d5fe3c642717f839184a872d954af75b5ca2",
+            "size": 497287,
+            "mtime_ns": 1796334597197347100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00150.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c8280c8158092fca01022dd51cc6dbd879323c46525ed7a91a225352d350428a",
+            "size": 467962,
+            "mtime_ns": 1796334597231653900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00151.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1d146713863682c0af818190a8650d463a14a99e9a86b404976c196f29135ceb",
+            "size": 509725,
+            "mtime_ns": 1796334597270135000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00154.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f6cb4aff33ec5e536f55151bb7ff8f13077c0c3f9fcb22c93283b64845650a79",
+            "size": 463289,
+            "mtime_ns": 1796334597381491700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00155.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a464f43d253add6ba1c5d76e0c54e04a336907c174c13e7352a691d3ed1cc60d",
+            "size": 458898,
+            "mtime_ns": 1796334597413659100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00156.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b371e9fa753c9b76689582ecb556019b1c3a89503f462c810c1f223b4f336956",
+            "size": 465977,
+            "mtime_ns": 1796334597447720700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00157.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7d4cf9e8c562510516ea93bc15be36efabdfc3aab97738b20ad86df115275ccb",
+            "size": 475130,
+            "mtime_ns": 1796334597482153700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00159.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "bf4f7d9b26644eec3f485ba71f5473086f542210fa2c8a5e911f8ba2b23c1a4a",
+            "size": 472587,
+            "mtime_ns": 1796334597547863700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00160.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "92510e3dc6820bb9a9c51685df2798849d56b52379a5a6cc196fcc78dd410fd5",
+            "size": 461655,
+            "mtime_ns": 1796334597585202000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00162.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "78e1ed9c809403f4690c06fe19a1b28a2d737e0fe640f33e1eff9a4e5a72f82a",
+            "size": 471598,
+            "mtime_ns": 1796334597655985200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00163.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "336172cf6f7fd86777f8b6546e6e632d38b558bf5b5de3972d60ac1cee5dd96a",
+            "size": 438910,
+            "mtime_ns": 1796334597692369600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00165.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b58e2ec5f98d4ff3877a9d6b096ffe362aa39a7e84139f032033006cb51555a3",
+            "size": 455633,
+            "mtime_ns": 1796334597762242500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00167.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e1d3f010e1463a2d8b0eceefa29c24f00b3ac527f778397ba068f2e4d558f54a",
+            "size": 441355,
+            "mtime_ns": 1796334597825062100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00169.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c5055db5d9ebd22ac5ab07517317cb8760d15a18a9dd096c7245919c86aceb89",
+            "size": 445280,
+            "mtime_ns": 1796334597893030800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00170.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "233eb5a7538a7eb83174506844a63d74c768a1cb589cd0251d6398bf9f925065",
+            "size": 442232,
+            "mtime_ns": 1796334597922088800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00172.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "23e6f6c3d08d443bb4d09b65f9f9362c37119c3ceaa8ec6550e3edf33e33ec69",
+            "size": 259970,
+            "mtime_ns": 1796334597980513800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00173.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "928c8f0ba44b25b08793779dd278f2c1a34806d9e955322201b34684328634e3",
+            "size": 293008,
+            "mtime_ns": 1796334598009745100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00175.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2420377a27acbf63961b9f760bdecd910666cf57f3513c1a4e15e8f95f500f55",
+            "size": 289284,
+            "mtime_ns": 1796334598058648000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00176.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "42d4c2ca5d162e705bc1656f10f823e22646accf1eacba984b8660ea991700cf",
+            "size": 268872,
+            "mtime_ns": 1796334598080248300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00180.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3d325f50818ad621995881035cc25f77d3c255f1accb342eb82705298c4fee27",
+            "size": 267344,
+            "mtime_ns": 1796334598178390800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00182.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4689128707ec4eba14910400b7691e645905fd304217acb5d58c6cabce12a25a",
+            "size": 267113,
+            "mtime_ns": 1796334598223879400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00183.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5dc9f345d2c860e304b67b6bf643a9c1b50c8d37d64ced1427fb3a16a0a3d927",
+            "size": 254735,
+            "mtime_ns": 1796334598246022800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00184.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "12261985b9840b775654d2c82972d4e7b2503416df26e575e2419cc07fa87177",
+            "size": 259763,
+            "mtime_ns": 1796334598271850400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00185.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2c1a4cd84a8126dc5ea1a78cc1be3eef510f771cd21aade5cbfa596ad5d5c4cb",
+            "size": 261104,
+            "mtime_ns": 1796334598295100400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00187.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5f80b45abbab597bd3e022ed8350f6d294dcc61096fec3ee56f0f177e9bab573",
+            "size": 265057,
+            "mtime_ns": 1796334598347654000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00188.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "61106b277f823bcb9a7ad70112e9655d10e38a3aa3f2e41f1479f23c5a594e3e",
+            "size": 264735,
+            "mtime_ns": 1796334598371796000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00189.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a806f2aabb89adfc080ac3c1e4d06a35b0cd8d27b7ebaa8ef37b205fb546ab38",
+            "size": 264625,
+            "mtime_ns": 1796334598394465200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00190.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "bf1660ae7e4dc8a45cd7c22e3f59d4da0949a40e1f11de64c3ad4971ca06294a",
+            "size": 292074,
+            "mtime_ns": 1796334598421342900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00191.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1ad2fc1857915100ed49292f8f76a4cccf0c7c64a7130a0cfb38d45ab4a221df",
+            "size": 285268,
+            "mtime_ns": 1796334598445856500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00192.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e8100aac9e5deb4e42823e3f697ac871073515b90b0db5df7a085d1cbe1f062e",
+            "size": 282542,
+            "mtime_ns": 1796334598467875100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00193.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "adf4bf586fec73ec3040ab65ecb29d94fb59f3c27b779624155611e7c8b6ff73",
+            "size": 281010,
+            "mtime_ns": 1796334598492023100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00194.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3c9efe196be4ad7cce5d75df99658817987f1a7038456d350a9994a1993c58c6",
+            "size": 259329,
+            "mtime_ns": 1796334598513617200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00195.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1b9a1d44ba660d4b7424293c11483b2b5fe74371d42b638ce27a6287c0dd08ab",
+            "size": 260700,
+            "mtime_ns": 1796334598535141200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00198.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8c966cb7b47dde5b3892a1cbb30e3e1114faf4b26ea4e2a5fc3289c902e221de",
+            "size": 270958,
+            "mtime_ns": 1796334598584933400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00199.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "52422004859c6c233a52e03f32efea280ba6509f2ad477236d433992ac5a6add",
+            "size": 271474,
+            "mtime_ns": 1796334598611851400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00200.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a9bc057b3eb31dc0e29d4c6ad26c93187726503936ff42a482298ab5751b5695",
+            "size": 275656,
+            "mtime_ns": 1796334598634861600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00201.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f84d99fee6c25f580d91c9ddd6a7f234cc39935ce965d83d9a075d9b557b10b7",
+            "size": 271048,
+            "mtime_ns": 1796334598660860300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00202.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f92ad116f814e1590ef6eec4e5c3005c8f9045f2a1fed18e2c7af0a2e216731f",
+            "size": 231940,
+            "mtime_ns": 1796334598685440700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00206.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "44619397b6217fe47402f2cd6ec10be4dafdee9c8f9a7018460b1d380587b413",
+            "size": 223258,
+            "mtime_ns": 1796334598750382400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00209.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "65c3af9c376d83c264001cca146f7a9a67f86179ca1ff2e3afdba740d00684ae",
+            "size": 225015,
+            "mtime_ns": 1796334598792982300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00210.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "09d90c6e981e8137648761029e24d594814addb4da7cdc3327dc0e932511493d",
+            "size": 215272,
+            "mtime_ns": 1796334598813534100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00212.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f9b339cda3186044129e50af01f25654006cdda0950b9a6d42d827f6c1aa0fde",
+            "size": 221793,
+            "mtime_ns": 1796334598834662800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00213.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f4887ce8fc886c9b4223f4b01d5517d0952133a67cf83327830da509aee203cf",
+            "size": 230747,
+            "mtime_ns": 1796334598855844400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00214.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c8bfd06aa77c1692ed5b8029ac27a50f34bf9e8f2132135b4e64cd507397fb52",
+            "size": 216456,
+            "mtime_ns": 1796334598881478600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00215.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6a08f953a190752a2d6002251dd5fad7d8c1cb13e370bc290ec24ad3ab452f96",
+            "size": 220621,
+            "mtime_ns": 1796334598902906200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00218.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "21bd198793f07f348d395eb43d94e40ad7e2a599ed4c27941c4fc5d21d55d2ed",
+            "size": 216154,
+            "mtime_ns": 1796334598944119100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00221.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2cad26b28fbe7565134002f26d694899c328ea12fe5eb19fda04856bf7787dd2",
+            "size": 217328,
+            "mtime_ns": 1796334598990281100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00222.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5c480c82f2a1d9ed587ee3139999061fa1add2725597da756c892d5b2b96bbbe",
+            "size": 245323,
+            "mtime_ns": 1796334599010790800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00223.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5a6659878c42a6ece20842b5be98bd70ac0385014e5353e1ed7838fa3f90b8f3",
+            "size": 237822,
+            "mtime_ns": 1796334599031798600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00224.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "74a4af3e8f0edb61d5bcf77ee7e192f86528c22c2d38a812523ceb66883fa11f",
+            "size": 231434,
+            "mtime_ns": 1796334599053661800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00226.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "076cf2f78387bfec814858871a54772cb7c39a6a203dfe11dd3f6ad744c8c06d",
+            "size": 228433,
+            "mtime_ns": 1796334599076667300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00228.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2c646a5553dc8ce8778f00db0720adba206a8e3859fc865821b26d5769991fa7",
+            "size": 231654,
+            "mtime_ns": 1796334599098526700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00229.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "42755c3bbc4787bac1b7765f4f9752e491decf9f778acf6b7522d3ea60b266b4",
+            "size": 225509,
+            "mtime_ns": 1796334599118576300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00230.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "70a809b06183cb1b4a6ea316fbea488ee69845fd6ef3a35d8fc3c4856debad6f",
+            "size": 235740,
+            "mtime_ns": 1796334599140873500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00231.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "84ca2ceadf3635ffbecaee8b398ea4417ae4311b7063c3b440c311245b1c1bed",
+            "size": 222538,
+            "mtime_ns": 1796334599161930200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00233.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5a72f7daa727f8122f5d913528c4cf536e8203a56366c7a61faf5dfc348837e3",
+            "size": 238123,
+            "mtime_ns": 1796334599181174900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00234.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2126c363ddbc1e42e62c49846a545f767574e0bb8694877a2609f2d466280cf3",
+            "size": 234429,
+            "mtime_ns": 1796334599204449200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00235.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f17e975a594ac94bc463640b0e20ca357f6ba578a1db349c973c6159fa1b6cbe",
+            "size": 253070,
+            "mtime_ns": 1796334599224498800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00236.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "732724e8dd54b8deabc312f49ce63fab540cce504e4a02292f2563cc941737ed",
+            "size": 240907,
+            "mtime_ns": 1796334599245981600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00238.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5198493d0e2352279a8713b9a4c50a6c4700ce04ce53fa43db656c0db40c9c4d",
+            "size": 232006,
+            "mtime_ns": 1796334599290525600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00239.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "626ab4db467292ae91f380648e836536f0c87eab482ff5d1a4e5d60e6f5d8e39",
+            "size": 240050,
+            "mtime_ns": 1796334599314117400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00240.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9229f9654069337bd6838a9667c16289b014f48172eb19336f37f31d8b05db29",
+            "size": 233217,
+            "mtime_ns": 1796334599336124700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00242.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "843a669f069f9c96525dc1380186fa5d099ca73bb34fbb0b04ba054ad068fb9b",
+            "size": 240452,
+            "mtime_ns": 1796334599361744900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00243.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b04f6319f9b99b474eb218761455d8d38c36ea71d681ae5c11c9dfbe6615f8a8",
+            "size": 236107,
+            "mtime_ns": 1796334599384201100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00245.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "51de5b26ab8a4776b315f6336356466b708662f515fcfcc84776dd22d0dfda3d",
+            "size": 232818,
+            "mtime_ns": 1796334599405338300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00247.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "bb4f273da1f7b2dc4c623cf398e763ae801349b18ed11022c09f90316de7064d",
+            "size": 235200,
+            "mtime_ns": 1796334599456643900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00252.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "75956bca4147e529aa5f493e135a3ac1c91a952a066a9baee07990aa56d4e70e",
+            "size": 229954,
+            "mtime_ns": 1796334599548794400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00253.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3f6d2c496e235bc0095d0c8c06915a28a3d96d840cdfacd515f33ba3efbb821c",
+            "size": 226232,
+            "mtime_ns": 1796334599571252900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00256.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "97ca91c8801b32a837d9efede9ff1c2808d9ef27c74970af7ce2e0064c6ed6df",
+            "size": 266590,
+            "mtime_ns": 1796334599650156600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00257.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "25ceb069cdcfe0c5690280764a1eea7cd04a267a5c34150f19cf9079505b75a7",
+            "size": 267309,
+            "mtime_ns": 1796334599675858600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00260.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "79e8d8fa8b8968d2b8d3fc046eadf28c2679e826a71272986c10aaf92cda41e9",
+            "size": 284242,
+            "mtime_ns": 1796334599722896700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00261.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9cffc6407c6eefddf70cdbb8c6c95f7ab514418a38fbb2a072e88be0b534cb98",
+            "size": 278699,
+            "mtime_ns": 1796334599752465700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00264.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "00d4d53684e9df6e8066b14792bcd93fc5618f92a95e6ad0d80546dcf77bcf33",
+            "size": 292829,
+            "mtime_ns": 1796334599836079700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00265.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "329d1530b0f901d9ff7811fcca5d0720f284a9e2a9a361cc32fd42cab1ae46d5",
+            "size": 289372,
+            "mtime_ns": 1796334599860184000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00266.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "16dc8156748ff65c6fcb345ec064f4833c5ff1026324a81784f3604f40faf9e4",
+            "size": 274172,
+            "mtime_ns": 1796334599883607000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00267.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "10bf86255d6a3d7807659b9489100922734c2b1946916984e18149262f020f9a",
+            "size": 273806,
+            "mtime_ns": 1796334599908323600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00268.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "decf5c09d81fd8b66329a2535f1c4edad52d22891389cb2f71d8ef99b861162a",
+            "size": 289222,
+            "mtime_ns": 1796334599933160100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00271.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5cc9111bb75b85892e6f350da6bbde0eec7fcf71f2aa2d4153fc07d61c588d8c",
+            "size": 238461,
+            "mtime_ns": 1796334600000307800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00272.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1e201b1d0c42a8deb0696c39cd9c0f1d9c10f773a4c9435613dd170ec0dfb19c",
+            "size": 234923,
+            "mtime_ns": 1796334600022958200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00273.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2078d8fbbc709634630d9fe3f83858997e6692ff325c55e6e436bb154f376e14",
+            "size": 233455,
+            "mtime_ns": 1796334600044907700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00274.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a3edfb4f7823a79186ab98ef14ce1988db26953813a19b0d62964cde6b999cd6",
+            "size": 227027,
+            "mtime_ns": 1796334600066280100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00275.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b5839e69003d777e256db8ae6032527c90b08c0fbcd399cbf4472cfcc3694bc4",
+            "size": 236458,
+            "mtime_ns": 1796334600094065000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00276.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "09e5f1784014339c3f59e1ac130bd02a1e65683be79702681ffe988229f837ec",
+            "size": 227953,
+            "mtime_ns": 1796334600115353800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00277.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a43725c9ee16d27c71522ec981c83e18cfbd2138a5c7afc9fe79af08aa69c09f",
+            "size": 227233,
+            "mtime_ns": 1796334600134887000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00279.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6adcff0aad64d797ed674540f02e3f2874d85d6d56bbc24979cfbf122a484bfb",
+            "size": 234168,
+            "mtime_ns": 1796334600180466700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00280.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5acd3253983db219b354dbe5519bcc301bc8c2fa9ad98f902529762fec8b97e2",
+            "size": 231777,
+            "mtime_ns": 1796334600201505900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00281.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "23f57371a56eb9dd30e2f97bd353194f25adbfe6665bc6eede64c147c4b04914",
+            "size": 231559,
+            "mtime_ns": 1796334600223847800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00282.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4751daf672d8bef693981f34c1c0ea2fa060495b3dfec773874895caab1ae6a9",
+            "size": 225286,
+            "mtime_ns": 1796334600246039000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00286.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "147003a6b01d2e5e1e685f92565a81b0298ca7e8346344510d07e58c30254b58",
+            "size": 221095,
+            "mtime_ns": 1796334600289031100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00288.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c13f92357439f19b7f8dbd86fc1aaf045bd9900316dd4fc7b4c3f536a24f6234",
+            "size": 225635,
+            "mtime_ns": 1796334600334955300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00290.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b7656a842756f34df5ef41e494ab9c03a27539ef86c925f54845afd130120c41",
+            "size": 225115,
+            "mtime_ns": 1796334600358029100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00291.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ab71ef6c5abc0640fc591eaa6e29f0008c22b980c99cda4b03fca598e4813d63",
+            "size": 228262,
+            "mtime_ns": 1796334600381021500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00292.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "254179ec9624595339e3248469bcd428be9d055cd61e49e80e0b24f922eff8e9",
+            "size": 216636,
+            "mtime_ns": 1796334600409015300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00293.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c32eb9f7b6bc55ea014727a298ac4102e4dcd6e49d65b3b40598aad64e628c9e",
+            "size": 219104,
+            "mtime_ns": 1796334600432922500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00294.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "22e4f6b74ffbdb38293becf281c8c58f6f259495cd85a8723f8a75a6a4612ce4",
+            "size": 220789,
+            "mtime_ns": 1796334600455410900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00298.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5f1de38cba5f54fc75b1ee97a00e42b53da10be7913f0c187f5ad9f740a60804",
+            "size": 281182,
+            "mtime_ns": 1796334600555509600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00299.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9f39f2a124659aa708b66c674939374518aedfec9878976f146caf0d23db4199",
+            "size": 261343,
+            "mtime_ns": 1796334600583668500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00300.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f4012c1ecebca62e29c22f278493f0b7b13874384a03962acff8097f2905192d",
+            "size": 257304,
+            "mtime_ns": 1796334600622765700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00301.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "819e465eb5bbf748227eb3144079fe9362e84d5e25077b5e5081aa608b785c59",
+            "size": 292302,
+            "mtime_ns": 1796334600664141700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00302.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6d7cccbcd0aaef926eff5d2cdcd708812f5038713e4eb0bc05c877b3276485e5",
+            "size": 261123,
+            "mtime_ns": 1796334600695458600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00305.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b0d52a03f1c2826094585907dbad0a38f3f9b7983ab06ff57b8ebb65a18d6e67",
+            "size": 267418,
+            "mtime_ns": 1796334600791296000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00306.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b93f4febe20f11c5e6f79ac45b36893e86dfb72c80d341e38e7781e80d402307",
+            "size": 266737,
+            "mtime_ns": 1796334600823419400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00307.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4334e8cdf02a0a2f2c959f5aa1e83f1e739774a30a58cde24d809a6d27a030fb",
+            "size": 266652,
+            "mtime_ns": 1796334600869370900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00308.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "297de62828e310df90172e05027a05c0cce457132c2bba8273ac093eaf865d94",
+            "size": 235307,
+            "mtime_ns": 1796334600899642400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00311.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "147acc4eff9cb62e5236aa5c68bc8a5d3dce9456d18f3fe666757620ca5b0e74",
+            "size": 230130,
+            "mtime_ns": 1796334600927371400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00312.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4d835324fea7e7f42c5b403247ac2d3a2a548155a27b43f1a98713c979c16d3a",
+            "size": 224711,
+            "mtime_ns": 1796334600956135700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00313.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "30a5e0d3f940ab75901be2f8926faa716172f0bc3c896cbaab21bb981a51b5db",
+            "size": 229573,
+            "mtime_ns": 1796334600982244200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00316.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d9c773099bb27afd4ba2f6fd7e40d374667440b12b110047c66a505ed84f94af",
+            "size": 224318,
+            "mtime_ns": 1796334601039811600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00319.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "cf50bc6cc9a194b81d2e92f83bcc5aae86c2da0f34310ec2b4caed5a786e1ec8",
+            "size": 229458,
+            "mtime_ns": 1796334601066213700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00320.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e582b1f6aef456e483509027da96dc748a3d224c9d8c87540119deedd52a83a9",
+            "size": 258481,
+            "mtime_ns": 1796334601095296500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00322.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5c2865f8c2c4fde89254fbbf6c52ec51d6a34819963bca9930382ff0b7021bda",
+            "size": 270820,
+            "mtime_ns": 1796334601151772700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00324.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "03865077155e4c70b394d1c434a57da87f23ed48e87de6ffcc75f8cfd2aa0365",
+            "size": 270992,
+            "mtime_ns": 1796334601204367100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00326.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b518f5e9dad1ecf12e5d9ad60b8a66f52cdfff65629d70bff3c983daeb0fa0e3",
+            "size": 269217,
+            "mtime_ns": 1796334601355000500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00327.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "475e3db9747631685b9af21f52223962910ce1829f2a5494bea8e2227c731cc0",
+            "size": 265752,
+            "mtime_ns": 1796334601379114000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00330.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "925e02dcb09934550b8bf7728888cfe5c94f1f5fa9c396b643e48188e135f0c9",
+            "size": 271084,
+            "mtime_ns": 1796334601466649400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00331.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "174a092a5ad01afa952373641642c41187adbad22c1f8c9d77dcab051130b205",
+            "size": 242491,
+            "mtime_ns": 1796334601497756000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00332.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "498c452e5b490f467c123597014229d4bfc62755c2fcb3612a1a31c0246e58eb",
+            "size": 292197,
+            "mtime_ns": 1796334601523842300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00334.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ebe642fb0954004b5b7a5e6a1b31672fce99cad844bf88c5e910b2fa4b379b07",
+            "size": 215916,
+            "mtime_ns": 1796334601545316600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00335.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "33ee578c34d339469b89c13d92a9cba1cc324920a6bdbaf10766c52ed4456341",
+            "size": 221575,
+            "mtime_ns": 1796334601570265400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00337.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "18b1d620e86bd3fc8445d6f551157e8ce9d6b7c90b8f4a5e40cb2edd27bd0bfa",
+            "size": 223901,
+            "mtime_ns": 1796334601593797000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00338.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9aaddffd6fe972bb32aed29cb3b3a184a3b7829f175694dfa3a4dcce7fa5fdc1",
+            "size": 223903,
+            "mtime_ns": 1796334601620162700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00344.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7510213239ca69eeec25bc7830b98eab7e8b63dd772d2d709102a1880beeada8",
+            "size": 281785,
+            "mtime_ns": 1796334601706843400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00345.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "780d098621071b7537b2fea994b67f4d2107e851119dba76efee1c630d114ad9",
+            "size": 261842,
+            "mtime_ns": 1796334601731991700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00346.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2c8bf62dbfb60915f2ddb2d55fbdb76cc66ce8d93dcd0e706e188f0f1c3a33c0",
+            "size": 281269,
+            "mtime_ns": 1796334601757625900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00347.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1d216993a604a937aefef30b1ee6ffc9a7376445375d103094e397f702b74c34",
+            "size": 288845,
+            "mtime_ns": 1796334601780138500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00348.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8af5350a3e609f04b1ee84831c3725481f9d986697fa000b725baccdc4edec7b",
+            "size": 279795,
+            "mtime_ns": 1796334601803292600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00350.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "878f28f326790ac468b70ef269a96251666517de606a45ccd6dada4eddbaa226",
+            "size": 269009,
+            "mtime_ns": 1796334601859732500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00351.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "dab0d12ecefc691e7116ec0e1087e5011daeb93d7c3d7b3b3ca36bb2fe31e82c",
+            "size": 267090,
+            "mtime_ns": 1796334601893181400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00352.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "79d1a3c272f6a5212518cf5659a6e818d232f0a02f7a6ffd544c1270d0662aea",
+            "size": 258591,
+            "mtime_ns": 1796334601930871300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00353.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "63b1e9209d6b98553a213033854ce5693ecac2fc57ad8488016f6d4a06439044",
+            "size": 229151,
+            "mtime_ns": 1796334601959269700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00354.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a052b9b948f5ee13f47b34cc3963a9f3b010d43ca07e964e736467a0e513e382",
+            "size": 286363,
+            "mtime_ns": 1796334601985386300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00355.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8d466cefd2193edaccb80b36fb53e3740d9feafe3ba38d73cf8dce46c08dd2db",
+            "size": 290388,
+            "mtime_ns": 1796334602015528900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00356.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3ba34e6e09e064afe81e20c641c761d70e6d48feed4c45bd284fbd4232a784e9",
+            "size": 272950,
+            "mtime_ns": 1796334602040156500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00360.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "34fa4586795302535652d7b0a4f2e2e65b3f645b86e3479c8eaec8e4a1236e74",
+            "size": 271250,
+            "mtime_ns": 1796334602117840900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00361.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "edbadc13ec4908bd12240df026d1912cade434e494ea8bff459a8169a15d2fc9",
+            "size": 287916,
+            "mtime_ns": 1796334602143297100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00364.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "eb0d7f9738278c43d6bab9935071e956f50252c2f8fe7c374516c4cb578f32a3",
+            "size": 271605,
+            "mtime_ns": 1796334602168936100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00367.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "05c5a5ceb8ead42854df016a890ad76e095d0d5f91cc8f946468f2659b66df2c",
+            "size": 272918,
+            "mtime_ns": 1796334602216987100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00368.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5bcb2f1445b4cd0b40f4131ddb7031603a96c81b4e64618df94b7e7bb9be90d5",
+            "size": 259812,
+            "mtime_ns": 1796334602242953500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00369.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3085d2827a3938921bed5b1c923c218fe97e7a2330f4435780078b40a186dc03",
+            "size": 297115,
+            "mtime_ns": 1796334602269563000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00371.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0d38577c537de48dd7dd058318c1501b043b49da9cce82e7b1204e3d6acd0bf2",
+            "size": 241293,
+            "mtime_ns": 1796334602315953800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00372.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1d7727e5c57f81ba93848efd502f3dab0c063a900f346eb35bb1543bb15a1cee",
+            "size": 223241,
+            "mtime_ns": 1796334602339305700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00373.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1b7b322de6f5d47b37d5ea7b40e5e4b7fbe261495e1979d434f4ce69cbf3dfbe",
+            "size": 230199,
+            "mtime_ns": 1796334602359168200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00374.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d5099d98ca488f406313585260cebedb355f32199eb789f82e79d7e87ced8c29",
+            "size": 239833,
+            "mtime_ns": 1796334602386306000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00377.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "dd183a29d29a325de6c88035b6dfbb384e96d4eecddf2f091a235eb3e319244e",
+            "size": 239497,
+            "mtime_ns": 1796334602430641300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00379.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ee6c37f7ca746c0b973c3a7b88a6bd60fd4ed1cd71badd6a59b47c3743eabddd",
+            "size": 234599,
+            "mtime_ns": 1796334602479045300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00380.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4f34994b10e257b5fed1dc9d23db9f98a104a3e20897b0062adc26ace05e4d5d",
+            "size": 228287,
+            "mtime_ns": 1796334602501933800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00384.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4d34a7cc08d4f860f6d7e64999b837ebf0e70f3e6074b22863b6e44d193f636b",
+            "size": 230831,
+            "mtime_ns": 1796334602568747500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00385.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9aac994a824f00666493899c6bc95f3e3ae4c13e91a0db32fc00236d431db809",
+            "size": 246203,
+            "mtime_ns": 1796334602593283100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00387.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d074916274d86f8e2dd31c73944631bb3a470ce0f567983807e5943096f971e0",
+            "size": 220143,
+            "mtime_ns": 1796334602647295000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00388.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "77e4b0bc8962af16c023ec2d7d8d34c8698b112d6f26ba938a924e7cdc036ee5",
+            "size": 228325,
+            "mtime_ns": 1796334602670040800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00389.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4e6e11cea8fe5bab897a878f908c8de3b2235e9661ea3050c5a16327f7a11979",
+            "size": 227347,
+            "mtime_ns": 1796334602692480200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00391.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f80b3d5eed57a29c023771155689c5e3f7a14be5030ea7030d5b315b84705c2d",
+            "size": 234713,
+            "mtime_ns": 1796334602747588500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00393.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c0ed3e4bb7089b2bd68faa69b05dabea0437a26b2d267e76d33af6ef6c21ef30",
+            "size": 240974,
+            "mtime_ns": 1796334602795330100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00394.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b0fc1574719c438d62d32092d3143e7323dea705fa93b7968ffbc69f02f71454",
+            "size": 242811,
+            "mtime_ns": 1796334602821719000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00397.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "fbc3a2d8cf820424fd6d6a5a054a9340238c75a1dc52040dbae8c0b3e2a55ef0",
+            "size": 229237,
+            "mtime_ns": 1796334602885145300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00398.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e73e60e9d948508d403bb97dae7202809518f2a8b4c5dcf4cf8fbb22a5aa1290",
+            "size": 270715,
+            "mtime_ns": 1796334602908339800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00399.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "704fb3311191b97eda34b68401a162117adb941d4de6e270dcba12994db4dfad",
+            "size": 283117,
+            "mtime_ns": 1796334602935618100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00402.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "967357ee063205f745b13cbdd6eb790ed34241f9b0ad5f0c65dc8ef168be41e2",
+            "size": 260530,
+            "mtime_ns": 1796334602960615800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00404.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e21dc03ac6d4c4f101752fa14be48d70ea763e25aff61904046c7bcd4276760a",
+            "size": 280960,
+            "mtime_ns": 1796334603008687700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00407.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9b0aee3803c32a7fa51f7d17589cc262c55121c9276ec3920683a53e15330c63",
+            "size": 279363,
+            "mtime_ns": 1796334603090073200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00408.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "660035f5a1d81f9bfc355cba94ef0aaeb48712780d34ceadf78cd8399d50b68c",
+            "size": 289482,
+            "mtime_ns": 1796334603116143900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00409.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8b3e9491c42e652fe52f7038180ed02240379d42971e8f8a255fe3f930363b3b",
+            "size": 288595,
+            "mtime_ns": 1796334603146720600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00410.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9261465b656970bdee849f1f8530e57d9f327183a232cc0ee042970c898904ae",
+            "size": 292900,
+            "mtime_ns": 1796334603178991900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00413.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ef02d4309a8598188a1b163f9e3026b51f4eb125c96c7ed08ce4bd069b2cec7c",
+            "size": 221524,
+            "mtime_ns": 1796334603230651200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00414.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a82341e1a249223f5102ee1091a51da56a025117811cead23734a0cc87f98611",
+            "size": 228199,
+            "mtime_ns": 1796334603257786000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00415.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0cea5a10f47711c44e91e7b74cc174fcf7b5b0393f95291ebe827b27b936bacf",
+            "size": 241763,
+            "mtime_ns": 1796334603281795200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00417.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "30d2307e2e6d7af03059e82f39b4e7967e53f6752d5f0bce48f491f458f56d32",
+            "size": 239414,
+            "mtime_ns": 1796334603332890800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00418.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "54581934df43ca393ff8719268cf70530a462d6fdcab4fdc6905fc2229f2e43c",
+            "size": 227020,
+            "mtime_ns": 1796334603358989600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00419.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3a5c54015171bbb56c764ce45ef67ced3afbe6eaf9fe3b32f4e131f46c68cc55",
+            "size": 228019,
+            "mtime_ns": 1796334603382997200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00420.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "97ed6e4b10c89b5a9c409988cdcb33cfda12e25d21112ed775c6b99316bec43a",
+            "size": 250342,
+            "mtime_ns": 1796334603414899400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00422.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8932db463db82ebe474118bd221e835a96537aec82cea07c75100dc82759293a",
+            "size": 226203,
+            "mtime_ns": 1796334603438835300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00423.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "cde12c5ad142ffe31008fe8711a5744db502ab48c5662b8766788bb3633fddc3",
+            "size": 222051,
+            "mtime_ns": 1796334603467078200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00424.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "22081096b27789e2c7bf5ae308d95cac4f0972e2a8c5716328df929b237b28eb",
+            "size": 227884,
+            "mtime_ns": 1796334603494460700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00425.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "bd23dffb77badfd41d7c5b91292534159bee1d06017f7558c05dcf821747c2a1",
+            "size": 232998,
+            "mtime_ns": 1796334603517462500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00428.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "400c8d0e3a495c825593eff6e92bd6fc5057068ff6dfd2f3cda9145f8efc2113",
+            "size": 238684,
+            "mtime_ns": 1796334603565909600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00429.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7ac1d8c58a7f340ada5323c8eb079dfbbf30c036d96419619734ea18003e839b",
+            "size": 243731,
+            "mtime_ns": 1796334603598600100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00430.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b83752fb9cdbc1b0d4c678950388cfca6d27d75a909eeefeb0699def9e55cd03",
+            "size": 231072,
+            "mtime_ns": 1796334603622993700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00431.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c29afe5c40276ec1457d42ab17667b609e1e015c6d0b81b4343e43db69a417ca",
+            "size": 219915,
+            "mtime_ns": 1796334603650133000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00432.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b1ca1ae79530c3c95a4f59d7ead19c9584e15e0d41bca586af88992d492e6768",
+            "size": 222467,
+            "mtime_ns": 1796334603673924000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00437.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "09559fc2acf991d984a9f61081955129bf320904da7f38aca85c40dec076a90a",
+            "size": 272731,
+            "mtime_ns": 1796334603791634500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00438.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "261cebea335699ff90a2af05315d0e213f3a0b5d644872b542dd169117ed2795",
+            "size": 295368,
+            "mtime_ns": 1796334603818824600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00439.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b8f0de2a5c2215fccbe1a00c6aeb3b19746c77f6dc68e400d3799793a3d327bb",
+            "size": 269875,
+            "mtime_ns": 1796334603844840800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00443.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "119f17c861f8c263304dc8cdd779013d397b5aebaf9c2d4f6e295e2dc27c8da1",
+            "size": 256268,
+            "mtime_ns": 1796334603945374000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00444.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c705b93f3f802622fa6d1904e8a97a498608eceeaa9074d8f01a235fe0bd0913",
+            "size": 252385,
+            "mtime_ns": 1796334603968102200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00446.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ec9f56d671f9b8bc37a86469dc7945b91769136525b41229cd1bb2267291e3af",
+            "size": 264296,
+            "mtime_ns": 1796334603991489800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00451.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6833b0f5fe4fbdf271024d4f54e6cae64cc80da82ebcbf5ba9df59557561d7cb",
+            "size": 276978,
+            "mtime_ns": 1796334604066008500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00453.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3a118db3468ea5c467074e2efa62a1b2b112ebc73ad548134cc8cff023d9670c",
+            "size": 235604,
+            "mtime_ns": 1796334604087231000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00457.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0582cd8166c033d6bc3b51d71ec2623ecd57d99f3c014c7db6be58035ee1f0ac",
+            "size": 238093,
+            "mtime_ns": 1796334604161908000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00458.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7e89df08acc33f981c249bed38f135f789336e741a9cbe1c322787051d172391",
+            "size": 247006,
+            "mtime_ns": 1796334604186260600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00463.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7f43e71c55cb9d5b4c939240148691708f42702c5cf38c9cc2a1f9ed1e3cd785",
+            "size": 253811,
+            "mtime_ns": 1796334604235684500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00465.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4b259275e586242b6e293763388aa8e80c35d573e3f20b07d5072dcac47170ac",
+            "size": 237203,
+            "mtime_ns": 1796334604283014200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00466.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "095e7ce19c3b7afdbe54a06b4f50c3de46a55709e9359b8b6708d68630dd5136",
+            "size": 223156,
+            "mtime_ns": 1796334604302924300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00467.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e8fd80f17db73a4250673c47206bfc0ca9dc98ed7fb809b11c336e9652aabf92",
+            "size": 254739,
+            "mtime_ns": 1796334604326749100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00468.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a563ebb11f25b007b4fe121c21d66679c40dc85f3f8efefa813ab29f16613cfa",
+            "size": 236427,
+            "mtime_ns": 1796334604351427800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00471.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "37d91db82fe214846972729b13bfe042b763913e04b6395606e6b1eb8cfb0a8b",
+            "size": 219936,
+            "mtime_ns": 1796334604396095100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00473.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9169d843b454988a2f7b1341f3138ba150eedf46c0518d473ed2a1675ab9c341",
+            "size": 240663,
+            "mtime_ns": 1796334604440503100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00474.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "abaa39ae15df0ac4f0425caccfa9b65ed52025a568da459dcbf2e0f57b852f6c",
+            "size": 229277,
+            "mtime_ns": 1796334604467507400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00475.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2e070d4bf1cf1a331770718daab16d6d797a5760b67a0f1c230113bbaae1574a",
+            "size": 233718,
+            "mtime_ns": 1796334604489797400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00477.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8b0b917baa5e946f4a0d5e7d34d8e23ed9eebe17c80dddd840237739304ed3f8",
+            "size": 245162,
+            "mtime_ns": 1796334604510305400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00478.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6b031e6717f3e8a9fe955735a8985f0a27478433acee4aa61e7be1e86054703c",
+            "size": 239193,
+            "mtime_ns": 1796334604532276000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00479.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "08cc75afd9ac5bd079b5f171cb043a60d07acfa70aa5bece6d1a299df943c8a8",
+            "size": 240247,
+            "mtime_ns": 1796334604556928600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00481.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "375312045d5a061e652e85a5beef6049299ecd1e233393a854c4afdb5813048e",
+            "size": 245160,
+            "mtime_ns": 1796334604583942400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00488.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a3b442e5883f8ab9856a897b32ecf78679b2c843a37588ac21c2a5ca717a92fa",
+            "size": 250523,
+            "mtime_ns": 1796334604684166300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00490.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "15d4a6e70800d76f6d8095d0a25af5ac88aa9a7e5fd5e63a9a8392f98b39ef8f",
+            "size": 290228,
+            "mtime_ns": 1796334604734299700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00491.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3ea1f4512d48312c8645d6e0f3819e86e2ec967e7a13243663e80b1bf1969a27",
+            "size": 266670,
+            "mtime_ns": 1796334604759785400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00492.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "fe375bd76f89d3326bd44e0fc1cc2b9fbb79bbef956ddf032ba5a994f586f794",
+            "size": 287275,
+            "mtime_ns": 1796334604787748100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00493.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6abf0fdc5abc2719c029d50a53acdf698366c31642be9b06ca8e9e80cc503945",
+            "size": 284085,
+            "mtime_ns": 1796334604811481300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00494.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "323a9a382fcf4dc396316165d6cc8bcfb2f3a0cc4a32e2d2ae6f69ca16655704",
+            "size": 291282,
+            "mtime_ns": 1796334604833928300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00495.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3fd9bde968f29961922760599e6b83fe0f036697a48c2e635dc4a9bb8e244447",
+            "size": 259805,
+            "mtime_ns": 1796334604857791200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00497.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a014a879cef64920c2302394292f115921844e1d8b24e67cd4286dcc4dd027cc",
+            "size": 277490,
+            "mtime_ns": 1796334604910810600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00498.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "08b55208184ad58cbf4a0b05f06504cff8fea63ab73bd8242105533d24222481",
+            "size": 294292,
+            "mtime_ns": 1796334604935668100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00499.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9c02387a574883af56027770719a6d3a384f57b1a9ac2ba0d70a152b4bccaf2f",
+            "size": 228646,
+            "mtime_ns": 1796334604959784900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00500.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f1525d0280394c68afa49f61185c6bb883716ccf746c3ae089dd702f5a715b33",
+            "size": 233592,
+            "mtime_ns": 1796334604982472200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00501.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0eb305ad804b2c1f253e30826cc8625bb356723ff2ab8f1d223cf02241dd0f94",
+            "size": 220938,
+            "mtime_ns": 1796334605002548800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00504.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "149058916cae95486e31cb681cdec8549012d7203b55a8e723eb0ab09383537c",
+            "size": 255952,
+            "mtime_ns": 1796334605052866200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00505.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "84a67aa2207ebc73dd4ce6196dee2d5d370e8d2817437a90b22c39dcf7c76234",
+            "size": 236556,
+            "mtime_ns": 1796334605075556100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00506.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8646c6a4a0c2a5b0a10a8771d32a77ae74aa066bcd606d9606c1297e007f95af",
+            "size": 259394,
+            "mtime_ns": 1796334605098924000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00510.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "497c6f113464ade4c4d0d3688f522b0f973e55c236a70a6573d5f7aea6237b54",
+            "size": 238522,
+            "mtime_ns": 1796334605169717000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00511.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "66d275324a73dde552f318aabaf193f11aee14f70c86cffbc98c55e4b3054fe5",
+            "size": 227917,
+            "mtime_ns": 1796334605191128100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00512.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d7808d20cb2d0f5dfc8b455686bfa54876a83a35ca33f9cde13db7c8ad758b08",
+            "size": 233937,
+            "mtime_ns": 1796334605213012600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00513.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f9404f9985bfd2c5e0e80550c1deb8cc2773dfa12519d3cb694521a6bea03d13",
+            "size": 241483,
+            "mtime_ns": 1796334605235974800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00515.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d746cb5fe0e7a2e5179af136da482cb3f5a48aaa64fbc9c6668d0e6f2e76536c",
+            "size": 232296,
+            "mtime_ns": 1796334605285699500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00516.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "00423ec1b1f17d149ffccba04aaf25dfa1d34df6a04191626a8ae563f1df1c8f",
+            "size": 225693,
+            "mtime_ns": 1796334605307624700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00517.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5f42c0c351c716a7b14572363602bba17999b891200d973fd0c7c54ba733ffee",
+            "size": 238515,
+            "mtime_ns": 1796334605336666700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00518.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a299dad4b2875a973b4e3934594ddcca689ab901f0c439c1b0c9d2240b780607",
+            "size": 238257,
+            "mtime_ns": 1796334605364907400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00519.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "657ff9330d4b7a4547d1583eee9d5a38c384660f0312ee7f885a8087d409c0ab",
+            "size": 253081,
+            "mtime_ns": 1796334605388849200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00526.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e985411900caeb11587ce389e5b4377349b72238e15ed295ebd313bc60b807f2",
+            "size": 231773,
+            "mtime_ns": 1796334605539578800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00527.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f6780ef7258cc74276c9861ca623830ad0328966773ce4d242bc3e452e0b59d1",
+            "size": 275740,
+            "mtime_ns": 1796334605562913500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00529.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1485f16e0105dcf237bdb1604cc7d96d826fd15f0fd70bd0791abd3c54cc3de6",
+            "size": 267422,
+            "mtime_ns": 1796334605632057500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00530.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c4ea758e1ef4b68c6d3fcfac3635b3c9de306974abfe1ea11944ee8d2a59ee4a",
+            "size": 282269,
+            "mtime_ns": 1796334605661526700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00532.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7ed15cf0dd19514a80ac75475686f0388653e35487c0c04b249d3b1bddf09697",
+            "size": 279861,
+            "mtime_ns": 1796334605687597300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00533.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "efa16b0c82131c672be43e843d8f2dbdbc682a9a27d64feedf395968ffae2c3a",
+            "size": 286962,
+            "mtime_ns": 1796334605719221800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00536.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7e637fce428e902098364e424a0068ad20807f2c7daaf5ea7d07ef43cc942b71",
+            "size": 286763,
+            "mtime_ns": 1796334605770506900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00537.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e8986dd7ce808e93517c28feb4bd03e68418bab5b86164f45e123d838ff2b343",
+            "size": 294685,
+            "mtime_ns": 1796334605800144800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00539.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f015d17a85fcd8c7c8769d0633a8a1a487bc536ebb91339125de668fb84f6a92",
+            "size": 291803,
+            "mtime_ns": 1796334605860958700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00540.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5573f36ca3d014b5b4ba60ff3fabf7e3eee823eaae84d8901898f8acbfb793ee",
+            "size": 285462,
+            "mtime_ns": 1796334605890406500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00541.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b1c4ca6eea6b185635c8049484c5c7e124ea711887928b4fe1a913ef2526f086",
+            "size": 288657,
+            "mtime_ns": 1796334605913539900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00543.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f44c3549279f027047f237d683fca0ce6b063ebf1976eafebf83fa21833e8b32",
+            "size": 250500,
+            "mtime_ns": 1796334605961915500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00544.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3520d76b013f5e2015c4df000e702df3afcd7f7825d939c6eba80d29de092852",
+            "size": 282629,
+            "mtime_ns": 1796334605989125200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00545.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1a087e2ab04c5e6ce94a6142408b9e368cc77c3cf2ddfef684c1ff3c3e1b3519",
+            "size": 277488,
+            "mtime_ns": 1796334606013053500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00546.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d2b67ff9c105cfefae06fc9a1f8bdfddb3110f42ae8abc9a3aeb42d161084672",
+            "size": 265119,
+            "mtime_ns": 1796334606035856300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00549.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "07cb0eae0c7be2768aabb5b3a8d65418688e88f01a8e53faccf2731c37b393b6",
+            "size": 246468,
+            "mtime_ns": 1796334606089010200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00550.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "780498d6d89e3357a75549a613b64e0843aa24442fa845136f180eacc93a08d3",
+            "size": 281858,
+            "mtime_ns": 1796334606120417100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00552.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0a313e02b96456a04fd1b892ee2c717acdda5520e9ed62110a70b07657c21991",
+            "size": 253940,
+            "mtime_ns": 1796334606168287300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00553.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d5e972d282cc293fa8822cdb9c856faa10b646da9778b4f0b2955782cbe9eed9",
+            "size": 259080,
+            "mtime_ns": 1796334606197744100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00555.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "29e4cf75c373a06247652657fce464c5cba77d494c58b6cf5bc78c1b0f791786",
+            "size": 273473,
+            "mtime_ns": 1796334606247953800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00556.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "89122ce2e365b1f295e3bfbddadb16926392338feec607bf330d04ae4f296ca0",
+            "size": 299468,
+            "mtime_ns": 1796334606270480000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00557.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "63a2e129f76285dfb2d5e2bbd77367de43b867a2ead48da574483427b6474006",
+            "size": 224710,
+            "mtime_ns": 1796334606293165900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00558.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6f1da791d27925b03612b508842fab5bccef50373f9816ce89616e8a6166d933",
+            "size": 229156,
+            "mtime_ns": 1796334606319916600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00560.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8d940ecc25c7862b5647fa337fab227e1aaecf51c7a7a07f3c84d3b52f24d754",
+            "size": 242875,
+            "mtime_ns": 1796334606362990000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00561.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "554f2fc2df8a408273d6f0a70ff08a6d9b8f1f85f852460ab4e8b8859f5403db",
+            "size": 236368,
+            "mtime_ns": 1796334606384250100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00562.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2b307a52c9e378a8480159340f727a2fbb4b451d3b621202937a82ca239abf49",
+            "size": 244342,
+            "mtime_ns": 1796334606406589800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00563.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5472362a2401c2a4256a2e54f93cb2780deb3e87db5b62e0e30d557970e809f4",
+            "size": 221537,
+            "mtime_ns": 1796334606429194100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00565.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ea71e2fbdcd878370455b329ed4aae6731db7b0ebcdb2b109d26106eb58a29ec",
+            "size": 213458,
+            "mtime_ns": 1796334606448684900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00567.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6d405e214080a2380fa24e5a7cbf45d4b2f8ff36c48873dfef25b96b322ca126",
+            "size": 218961,
+            "mtime_ns": 1796334606474590700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00568.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f6a178e71414b3c9871e8cdffebf5839ac833ea0603f3b3e6020c832c40b25e9",
+            "size": 249652,
+            "mtime_ns": 1796334606496168300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00569.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6d5fbb3e44249b8023a262d0fb1b77efb4670ce3cbbaa46894f0dd58083cfa78",
+            "size": 230299,
+            "mtime_ns": 1796334606516764900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00570.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a74b38d699b682d468ec1b9e593e5e13a5fedaec1e39caad2cbeacfb679ad5ff",
+            "size": 234954,
+            "mtime_ns": 1796334606540791700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00571.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "d2b598781f400836708f1e12c8e338819af58bf49882f6ea3ab2c33932a814ef",
+            "size": 235759,
+            "mtime_ns": 1796334606564146000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00573.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e2b9f97a2a3be2ed92b528d8a6d68424ed3759bbc3493f3f000dada057fd2c09",
+            "size": 242174,
+            "mtime_ns": 1796334606608216700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00574.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ace04d5d5dcdce38350c5cb2a842f582425a9524eeae00f82c11ce78d434b8d4",
+            "size": 240734,
+            "mtime_ns": 1796334606633114800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00579.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6eaa603b63b99c398f9f838ab6d46347184fba6cb0e824a3b584e606044c9cf6",
+            "size": 252698,
+            "mtime_ns": 1796334606725661300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00580.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5a1cad5bbd33db90e3231a41ecd2d14ca5fbb52a03158ff4faf8edeadd7f693e",
+            "size": 241355,
+            "mtime_ns": 1796334606748589300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00581.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "27abc1074825b0b81209f15773e3e4daf4ec4999d088a6d9e2573b62fbd1d424",
+            "size": 234193,
+            "mtime_ns": 1796334606771549200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00582.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "fb428de1d62749eff21b67d5d0275231af335e5a479bae87a4e7dcf843b5f1ea",
+            "size": 237306,
+            "mtime_ns": 1796334606794104400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00583.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c4a8f81415a9e1ed629cb84bf291bbefe748a230479f24043ccb3209e91f4394",
+            "size": 234234,
+            "mtime_ns": 1796334606815638300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00584.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f0b0ffbcb59acd0b58d2cf149a2de337bd0f568b70e434e4c1ac4007d1540278",
+            "size": 243371,
+            "mtime_ns": 1796334606838361400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00585.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "dcbe0ded213d2a74be83e1e0400841303ea30f7c4edb91797a2b7bf0b891b264",
+            "size": 229585,
+            "mtime_ns": 1796334606865443900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00586.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a6046e73517234d3b3b49e92855d70173338075e5cd927d1a95d01350abf49d4",
+            "size": 236833,
+            "mtime_ns": 1796334606888069900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00587.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3f45835aa7de9357f0f661e3ca4e4159dc5f8e7d5e9b1b6dc73f3db3d0334670",
+            "size": 241091,
+            "mtime_ns": 1796334606909571200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00588.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "4316e8c43bbb3dbb9c961fe305bfe3e79434da7c1c2cecc4c43dd1410bb3675f",
+            "size": 239825,
+            "mtime_ns": 1796334606933688600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00589.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c0b9187c0eb173e4142fcdfeb6feb8682fbfbac7c9ccb5845acd4703e1ddce3c",
+            "size": 238438,
+            "mtime_ns": 1796334606956649900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00593.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c22913f7a58fca0301e07e7825c71efdf52fc08f0c4e817b8a60e301d218ea75",
+            "size": 246897,
+            "mtime_ns": 1796334607024748300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00594.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b0570630e92d3a9cb3a87c00722d0e20c76c8c5c4137650bea5eb2d983d25d2f",
+            "size": 228599,
+            "mtime_ns": 1796334607046012700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00595.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "9aea6688dfdb9fd731d44e63a7cf75bd6906736915684d74fb65f15f000d9337",
+            "size": 237389,
+            "mtime_ns": 1796334607067245900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00596.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f52bd1e0faf0d22a51b888fbb6780082a38e221880c19ccff75822b5f90eb186",
+            "size": 237129,
+            "mtime_ns": 1796334607094434400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00599.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "a0cd139a7c694fdd01c30d30aa4f14e9b6be4fdc95904d7cffb437ffe8c92101",
+            "size": 249048,
+            "mtime_ns": 1796334607144053200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00600.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "523242d195e47bf92d162c626e297b863f07e88de1b6204b166554df3649e12d",
+            "size": 241573,
+            "mtime_ns": 1796334607166956400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00601.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "5134eb9c751fa1aa2e93d9142fef690ffa6fcb9985dd12e2a91a60d404aeba95",
+            "size": 235522,
+            "mtime_ns": 1796334607192688700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00604.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b983cf7481c32599c304b7f1fdf660b7d1b41703d154c9a751adfbbb35798ebb",
+            "size": 242079,
+            "mtime_ns": 1796334607263112100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00608.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "473e0fe0975301677e60222b774e44bc34647c8c5eb07e944e90e32b3b3a06c1",
+            "size": 228446,
+            "mtime_ns": 1796334607284068200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00612.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "e35280274db3f2c01a8aa4fc7aa8767e8c4583030e43905f2205e46d715a223b",
+            "size": 230033,
+            "mtime_ns": 1796334607354261800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00613.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "224eb12f6126cce7610c10a1337ec53eb8426c68244b94d1da56bd96a99f55ab",
+            "size": 228699,
+            "mtime_ns": 1796334607377771100
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00614.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "35413ffe6b009a044717e70e6e37a416824db6dc2f4bb39fcacf12fef7dda38b",
+            "size": 215649,
+            "mtime_ns": 1796334607401982800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00615.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "97a9dafa076b646bf34b9bd61081581116c84dffe6977776af0d833e8d1837f8",
+            "size": 222045,
+            "mtime_ns": 1796334607423364000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00616.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "67e9cee41c0661adc390f9f07f9309758b202b6d7175c2c2b6d05d6610d82217",
+            "size": 236149,
+            "mtime_ns": 1796334607441934500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00617.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1462ce71643b396556364340de3671829730f957e2e7c4dee0fa2e729b0fc8aa",
+            "size": 230238,
+            "mtime_ns": 1796334607470089200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00620.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6ff44a9ba176c783a2737eec9599503e539aa9d121dec7f4fa0e3d71039a7e29",
+            "size": 243238,
+            "mtime_ns": 1796334607537524900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00621.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0080dfd8cf96f619862c1c2f9c97b91ec46d8c53b96a1e35d218e5ec5096b5ff",
+            "size": 230384,
+            "mtime_ns": 1796334607560086000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00623.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8ce89b7a25d4f1380fe109b567600b36f3a9feb83d9124ddf6d351f814a949ba",
+            "size": 215078,
+            "mtime_ns": 1796334607580714600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00624.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "98dae6c779cfe294d5d932ce05ef6b2026b6d59cf3358f3766b1ef736860416d",
+            "size": 226390,
+            "mtime_ns": 1796334607604150000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00626.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c09c3d6fc891465866014f14f9a4b848cfb344411072c6994609f479f818320f",
+            "size": 231813,
+            "mtime_ns": 1796334607659798900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00627.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3360d053331ea1823b8dd3e911de2442763b6d13b82b9e3f14a979ab3a62a0d4",
+            "size": 220359,
+            "mtime_ns": 1796334607682156900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00628.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6430e556a867e4f40d864d2d4755d18af0a0e35465bd889522ed219ebb453d9d",
+            "size": 226192,
+            "mtime_ns": 1796334607704221700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00629.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0dc105759ac2e1599dfc45b57808df17c69bd1496795f673f345ba906d3ab11c",
+            "size": 241516,
+            "mtime_ns": 1796334607728741800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00630.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b0d18d4afa4f07db5da83ee089f8f6f0f8b8081dcbc56cd60425eb2421822a25",
+            "size": 217371,
+            "mtime_ns": 1796334607752924200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00632.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "0d6182189c7f7332ee442632f98b861fb074a486de96a80b8e9714adda781635",
+            "size": 211077,
+            "mtime_ns": 1796334607790626700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00633.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "93569b2a693e0df27c8dc179aafd4214bee5be48dd3c3c3231a4e42c963bee18",
+            "size": 242500,
+            "mtime_ns": 1796334607810037800
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00637.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c3b0149cc69e913f90ba7314ab10d948356592e2abc67d4890b85b0ed4144a33",
+            "size": 259832,
+            "mtime_ns": 1796334607876507600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00638.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "3ea0475ea7fd6ef512012109abbf842dfabd55c6ff57640646e83e9c03532bff",
+            "size": 269627,
+            "mtime_ns": 1796334607898061000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00639.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ae993d352ddd09fe9ade90286470d723f238d82fe1cf5ac0ae7439bf5a2c6803",
+            "size": 277828,
+            "mtime_ns": 1796334607919539900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00641.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "772af19b55bacf8ef7aaf6414e513ce480e908cae6c11f656f28e92cb6a012cc",
+            "size": 270752,
+            "mtime_ns": 1796334607968873600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00642.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "2e3ed0bb3dde8cc6bfafcfa36873435ddafe188f00ac90fbb68d5982bc84d5e8",
+            "size": 266943,
+            "mtime_ns": 1796334607991591900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00643.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1f902c33d52664dbd28e15fa46357ac6381addd0d078e587fee106b8cff9de23",
+            "size": 251499,
+            "mtime_ns": 1796334608015978400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00644.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "22c7d9115f7203f383c2b32ba4d887d1cdce4c60e365f0ac037d046ae70e187b",
+            "size": 254214,
+            "mtime_ns": 1796334608038790900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00645.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "6f2b6750cb0f44301745f994626bf5ec1ad124d95aad992ca2558883a7425c1d",
+            "size": 259498,
+            "mtime_ns": 1796334608064894400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00646.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8071b1ad727cc7529e5279d30cd27edaedde5335541cf2be47a339ab40a98785",
+            "size": 275297,
+            "mtime_ns": 1796334608086688600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00647.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "b66fdca785759ae5150f1f153c00b2cfa9c5cba728453602caa12761b2a4d5a7",
+            "size": 256010,
+            "mtime_ns": 1796334608109808300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00648.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "dc41f7f9d64c264af457f433ef7fa8f2ff5143ee17f90c1ec40e030461bbf7b5",
+            "size": 276923,
+            "mtime_ns": 1796334608134966200
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00650.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "8ca9cceb54c6fcc80ae2f09b1be5e659f37fa3973d67a6368ff45bc5dcb4a8fe",
+            "size": 249524,
+            "mtime_ns": 1796334608184777000
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00651.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "1913867a04a3db3509b94656cc84d7efcdac2f8a582dc7e0236dc288dd2e6aad",
+            "size": 269965,
+            "mtime_ns": 1796334608207951700
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00652.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "c0af3174ee73f21717f25f85f10a26a30fa454ec535ccfc614c2459e8683a36f",
+            "size": 344208,
+            "mtime_ns": 1796334608246207300
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00656.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "f792f57debf7e66850b1bf73a7c671c637e87618a54b15a786bd7967b746b285",
+            "size": 265489,
+            "mtime_ns": 1796334608309592900
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00658.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ae96cee6543d742fc201a48e528b830eafd8396b90b50eebba33f76ff4b675b7",
+            "size": 261668,
+            "mtime_ns": 1796334608334834400
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00660.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "877a4fb2333187fc07d3a7ef9c00f03601a5274227a2a1ff25d14cd897ee1da9",
+            "size": 290019,
+            "mtime_ns": 1796334608360225500
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00662.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "ba4c30fa1d0d8288cc63418123c7c37047ae803047ae4c1092822f87e4af390e",
+            "size": 264160,
+            "mtime_ns": 1796334608383002600
+        },
+        "D:\\ДАТАСЕТЫ НА ВКРМ\\ЭТАП 4 АНАЛИЗ ПУСТОТ ШАРОВ БГА\\DATASET_BALL_BIG_SEGMENT_577_SPLIT\\images\\train\\00664.png": {
+            "splits": [
+                "train"
+            ],
+            "sha256": "7e6d0fe447cd5faaaf87144f7a6cc20da79c4d48beadd9d5c13e91b012addcbd",
+            "size": 282220,
+            "mtime_ns": 1796334608407603200
+        }
+    }
+}

@@ -1,0 +1,114 @@
+{
+  "stage": "cross",
+  "source_request_sha256": "cdbcaa9a540fa3e50705e53beeee163f430b1483040e9730d10d888d95ce6894",
+  "source_summary_sha256": "11def764d6cb0e3afb58d6d6cd13b110971648067ae6ae12dfb8338340e377c1",
+  "models": {
+    "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L32\\ae\\weights\\best.pt": "L32",
+    "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L128\\ae\\weights\\best.pt": "L128"
+  },
+  "recipes": [
+    {
+      "recipe_id": "9e311f6ed784c4dda2755656",
+      "parameters": {
+        "roi": "otsu_input_ellipse",
+        "polarity": "auto",
+        "roi_sigma": 1.0,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "iterations": 2,
+            "kernel_px": 7,
+            "operation": "erode",
+            "shape": "Cross"
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "absolute",
+        "percentile": 99.0,
+        "absolute_threshold": 0.04,
+        "mad_coefficient": 4.0,
+        "median_size": 0,
+        "min_area": 10.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.05,
+        "min_peak_error": 0.05,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 8,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L32",
+          "factor": "baseline",
+          "value": "L32"
+        }
+      ]
+    },
+    {
+      "recipe_id": "e306fa2aeadc7b4f5ec4d131",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "iterations": 2,
+            "kernel_px": 7,
+            "operation": "erode",
+            "shape": "Cross"
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.0,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "baseline",
+          "value": "L128"
+        }
+      ]
+    }
+  ],
+  "test_excluded": true
+}
