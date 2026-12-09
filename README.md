@@ -37,3 +37,7 @@ Deep опубликован: [отчёт](%D0%90%D0%B2%D1%82%D0%BE%D0%BF%D0%BE%D
 ## Cross и OFAT — готовность следующего этапа (09.12.2026)
 
 Код опубликован в Neuro_threshold/master: [56b1e14](https://github.com/VorotilovRoman/Neuro_threshold/commit/56b1e1417afaa157289ef28e4ec47171824a72c6), [d948545](https://github.com/VorotilovRoman/Neuro_threshold/commit/d9485453c1aff5ac7c1c2a976bf1efb168137106). [Инструкция запуска](https://github.com/VorotilovRoman/Neuro_threshold/blob/master/docs/ae_fixed_research.md). Cross: 2 модели × 2 пресета × 519 изображений = 2076 оценок; OFAT: один фактор за раз вокруг обоих исходных пресетов, одинаковые дедуплицированные рецепты для обеих моделей. TRAIN 404, VAL 115, TEST исключён. Дополнительные метрики F2, ROI missed fraction и дельты относительно исходного пресета. Веса неизменны. Результаты Cross/OFAT в BGA_AE_128 пока отсутствуют; успешный локальный прогон тестов и экспериментов не подтверждён. Следующее действие — pytest, --plan, затем cross и ablation; публикация в `Автоподбор L32 L128 Cross OFAT`. После этого — анализ эффектов на TRAIN, выбор на VAL. Независимый holdout остаётся необходимым.
+
+## Cross / OFAT — фиксированные веса (10.12.2026)
+
+Cross и OFAT завершены: 105 876 оценок, 408 групп, без TEST и переобучения. Аудит, парные эффекты и Pareto-фронты: [Анализ Cross OFAT](docs/Анализ%20Cross%20OFAT/README.md). Лучший исследовательский VAL F1: L128 68,56%, L32 67,18% (anchor L128, min_peak_error=0.04). Это не новые TEST-результаты. Следующий факторный план предложен, но пока не запущен.
