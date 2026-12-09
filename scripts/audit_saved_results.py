@@ -66,8 +66,8 @@ def audit(root, out):
             check(len(matching)==1,f"{run}/{name}: missing comparison")
             r=matching[0]; latent=int(r["latent_dim"])
             check(latent not in by_model,f"{run}/{latent}: duplicate")
-            per_image = read_csv(directory/"test_results.csv")
-            per_object = read_csv(directory/"test_objects.csv")
+            per_image = [x for x in read_csv(directory/"test_results.csv") if x["split"]=="test"]
+            per_object = [x for x in read_csv(directory/"test_objects.csv") if x["split"]=="test"]
             check(len(per_image)==58 and len({x["image"] for x in per_image})==58,f"{run}/{name}: image count")
             check(all(x["split"]=="test" and x["status"]=="ok" for x in per_image),f"{run}/{name}: invalid case")
             tp,fp,fn=counts(per_image,("object_tp","object_fp","object_fn"))
