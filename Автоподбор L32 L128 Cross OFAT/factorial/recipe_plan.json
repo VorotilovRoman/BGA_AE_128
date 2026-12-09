@@ -1,0 +1,2751 @@
+{
+  "stage": "factorial",
+  "source_request_sha256": "cdbcaa9a540fa3e50705e53beeee163f430b1483040e9730d10d888d95ce6894",
+  "source_summary_sha256": "11def764d6cb0e3afb58d6d6cd13b110971648067ae6ae12dfb8338340e377c1",
+  "models": {
+    "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L32\\ae\\weights\\best.pt": "L32",
+    "C:\\Users\\prodis\\PycharmProjects\\BGA_AE_128\\модели обученые по пресетам\\Сравнение размерности выбранной архитектуры\\BGA_ConvGN_DAE_128_L128\\ae\\weights\\best.pt": "L128"
+  },
+  "recipes": [
+    {
+      "recipe_id": "e306fa2aeadc7b4f5ec4d131",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "iterations": 2,
+            "kernel_px": 7,
+            "operation": "erode",
+            "shape": "Cross"
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.0,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "baseline",
+          "value": "L128"
+        }
+      ]
+    },
+    {
+      "recipe_id": "ea1627303e22907189e08aa7",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "8694565a77ccd80356d0ec8a",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "002446ad899a6bdfa41d9ee7",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "28397f2b16af2c5b609ed794",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "3eeae87746c0ae9eac37c575",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "dcafc86369a1d66b89a7b290",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "024350590c1fd7b1f0248398",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "75be9590d5c033b3834f36a3",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "0ad0b22327db5d4f8c4c79ab",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "93cf1ac2dec7afc92162839a",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "793da507d904dbb48ceb4bfe",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "ed966b294265b24d71cacba1",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.03,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.03,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "deabbae6206cb4b829e7a6eb",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "3a2379bc1fe964e727e40193",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "aed626aad19be6f8b1af0155",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "44fe1775c8828c2cc129ce38",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "82fdd558adc9ed5952848ebd",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "dbdcf3d25ee93dd1f76a24f8",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "4068a04c658703b03c1f1efa",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "aa8efee748169135a632af43",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "9e62cad424ecfe85a9a00e5c",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "0fd0359420ac8bd3ad7598f4",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "9fb9b984a59010d4a638dd72",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "18e074a8eaaec71e0f866a42",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.035,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.035,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "5cbc9a0add9076f9bf30ea61",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "def1deb88e01f3d1a6663eb2",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "f18e4d7822d8cddaebb93fcb",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "2750d6824dc28b7f3584c8c1",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "8467743dbaa44db48fe8c055",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "3a72e83f8f08713833ee6bd5",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "8dcefc344fb061016fa44ec2",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "de4dcc1222b9e9709173a62e",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "2ce19c787b219a3341fb3ce4",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "8b44b5c285b7d5b388188033",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "38edede5a17404ae3e7947f8",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "578f927c3d535ce4d7a61e52",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.04,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.04,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "2f102381e7a12df9b8ba98a2",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "d95be3c29d5cac8d26cb283d",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 87.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "87fe1f7a5b052c48bee9b0f0",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "0c1add3ebd7b73235e28325f",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 87.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 87.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "10d889e3d707d16575c9c914",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "472ad21914d55d3c348e142d",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 90,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "152808967ae5b220c4ce2443",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "cd9ed2cfc1bb18aae98f4178",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 90.0,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 90,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "e25c5bcca2bdb02335c498bc",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "97ec6705ba9ec5f56551e75e",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 0.5,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 92.5,
+            "sigma": 0.5,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "762204a04bde95c17628522d",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 1
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 1
+          }
+        }
+      ]
+    },
+    {
+      "recipe_id": "703ea2938261745bb17a6eb7",
+      "parameters": {
+        "roi": "otsu_input_circle",
+        "polarity": "auto",
+        "roi_sigma": 0.5,
+        "roi_components": "largest",
+        "fill_holes": true,
+        "roi_erode": 3,
+        "roi_morphology": [
+          {
+            "operation": "erode",
+            "kernel_px": 7,
+            "shape": "Cross",
+            "iterations": 2
+          }
+        ],
+        "metric": "positive",
+        "sigma": 1.0,
+        "threshold_mode": "percentile",
+        "percentile": 92.5,
+        "absolute_threshold": 0.35,
+        "mad_coefficient": 6.0,
+        "median_size": 3,
+        "min_area": 25.0,
+        "max_area": 0.0,
+        "units": "model",
+        "min_mean_error": 0.02,
+        "min_peak_error": 0.045,
+        "min_circularity": 0.0,
+        "max_eccentricity": 0.0,
+        "min_solidity": 0.0,
+        "max_aspect_ratio": 0.0,
+        "min_border_distance": 0.0,
+        "min_contrast": 0.0,
+        "connectivity": 4,
+        "morphology": [],
+        "merge": false,
+        "image_rule": "candidates",
+        "image_threshold": 0.1,
+        "output_mode": "segment",
+        "class_id": 0
+      },
+      "tags": [
+        {
+          "anchor": "L128",
+          "factor": "factorial",
+          "value": {
+            "min_peak_error": 0.045,
+            "percentile": 92.5,
+            "sigma": 1.0,
+            "roi_iterations": 2
+          }
+        }
+      ]
+    }
+  ],
+  "test_excluded": true
+}
